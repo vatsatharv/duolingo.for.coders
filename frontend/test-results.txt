@@ -1,0 +1,4929 @@
+﻿
+> redcap@0.2.0 test
+> vitest run --run
+
+
+[1m[7m[36m RUN [39m[27m[22m [36mv2.1.9 [39m[90mC:/Users/KIIT0001/Downloads/orangecap/redcap[39m
+
+ [32mΓ£ô[39m src/utils.test.ts [2m([22m[2m16 tests[22m[2m)[22m[90m 14[2mms[22m[39m
+npm : [90mstderr[2m | src/Practice.test.tsx[2m > [22m[2mPractice quiz 
+flow[2m > [22m[2mmarks a correct answer as solved
+At line:1 char:1
++ npm test -- --run 2>&1 | Out-File -FilePath test-results.txt -Encodin ...
++ ~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([90mstderr[2m...nswer as solved:S 
+   tring) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+[22m[39mΓÜá∩╕Å React Router Future Flag Warning: React Router will begin 
+wrapping state updates in `React.startTransition` in v7. You can use the 
+`v7_startTransition` future flag to opt-in early. For more information, see 
+https://reactrouter.com/v6/upgrading/future#v7_starttransition.
+ΓÜá∩╕Å React Router Future Flag Warning: Relative route resolution within Splat 
+routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to 
+opt-in early. For more information, see 
+https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
+
+[90mstderr[2m | src/App.test.tsx[2m > [22m[2mnavigation[2m > 
+[22m[2msends logged-out visitors from a protected page to log in
+[22m[39mΓÜá∩╕Å React Router Future Flag Warning: React Router will begin 
+wrapping state updates in `React.startTransition` in v7. You can use the 
+`v7_startTransition` future flag to opt-in early. For more information, see 
+https://reactrouter.com/v6/upgrading/future#v7_starttransition.
+ΓÜá∩╕Å React Router Future Flag Warning: Relative route resolution within Splat 
+routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to 
+opt-in early. For more information, see 
+https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
+
+ [31mΓ¥»[39m src/App.test.tsx [2m([22m[2m6 tests[22m[2m | [22m[31m1 failed[39m[2m)[22m[33m 5969[2mms[22m[39m
+[31m   [31m├ù[31m register and log in[2m > [22mcreates an account and opens the dashboard[33m 4981[2mms[22m[31m[39m
+[31m     ΓåÆ Unable to find role="heading" and name `/welcome back, asha/i`
+
+Ignored nodes: comments, script, style
+[36m<body>[31m
+  [36m<div>[31m
+    [36m<div[31m
+      [33mclass[31m=[32m"app"[31m
+    [36m>[31m
+      [36m<a[31m
+        [33mclass[31m=[32m"skip-link"[31m
+        [33mhref[31m=[32m"#main"[31m
+      [36m>[31m
+        [0mSkip to content[0m
+      [36m</a>[31m
+      [36m<header[31m
+        [33mclass[31m=[32m"header"[31m
+      [36m>[31m
+        [36m<a[31m
+          [33mclass[31m=[32m"brand"[31m
+          [33mhref[31m=[32m"/dashboard"[31m
+        [36m>[31m
+          [36m<span[31m
+            [33mclass[31m=[32m"logo"[31m
+          [36m>[31m
+            [36m<svg[31m
+              [33mclass[31m=[32m"lucide lucide-code-xml"[31m
+              [33mfill[31m=[32m"none"[31m
+              [33mheight[31m=[32m"24"[31m
+              [33mstroke[31m=[32m"currentColor"[31m
+              [33mstroke-linecap[31m=[32m"round"[31m
+              [33mstroke-linejoin[31m=[32m"round"[31m
+              [33mstroke-width[31m=[32m"2"[31m
+              [33mviewBox[31m=[32m"0 0 24 24"[31m
+              [33mwidth[31m=[32m"24"[31m
+              [33mxmlns[31m=[32m"http://www.w3.org/2000/svg"[31m
+            [36m>[31m
+              [36m<path[31m
+                [33md[31m=[32m"m18 16 4-4-4-4"[31m
+              [36m/>[31m
+              [36m<path[31m
+                [33md[31m=[32m"m6 8-4 4 4 4"[31m
+              [36m/>[31m
+              [36m<path[31m
+                [33md[31m=[32m"m14.5 4-5 16"[31m
+              [36m/>[31m
+            [36m</svg>[31m
+          [36m</span>[31m
+          [36m<span>[31m
+            [36m<span[31m
+              [33mclass[31m=[32m"brand-name"[31m
+            [36m>[31m
+              [0mRedcap[0m
+            [36m</span>[31m
+            [36m<span[31m
+              [33mclass[31m=[32m"brand-tagline"[31m
+            [36m>[31m
+              [0mLearn, practise, improve[0m
+            [36m</span>[31m
+          [36m</span>[31m
+        [36m</a>[31m
+        [36m<div[31m
+          [33mclass[31m=[32m"header-actions"[31m
+        [36m>[31m
+          [36m<button[31m
+            [33maria-label[31m=[32m"Switch to dark mode"[31m
+            [33mclass[31m=[32m"icon-btn"[31m
+          [36m>[31m
+            [36m<svg[31m
+              [33mclass[31m=[32m"lucide lucide-moon"[31m
+              [33mfill[31m=[32m"none"[31m
+              [33mheight[31m=[32m"20"[31m
+              [33mstroke[31m=[32m"currentColor"[31m
+              [33mstroke-linecap[31m=[32m"round"[31m
+              [33mstroke-linejoin[31m=[32m"round"[31m
+              [33mstroke-width[31m=[32m"2"[31m
+              [33mviewBox[31m=[32m"0 0 24 24"[31m
+              [33mwidth[31m=[32m"20"[31m
+              [33mxmlns[31m=[32m"http://www.w3.org/2000/svg"[31m
+            [36m>[31m
+              [36m<path[31m
+                [33md[31m=[32m"M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"[31m
+              [36m/>[31m
+            [36m</svg>[31m
+          [36m</button>[31m
+          [36m<div[31m
+            [33mclass[31m=[32m"popover-wrap"[31m
+          [36m>[31m
+            [36m<button[31m
+              [33maria-expanded[31m=[32m"false"[31m
+              [33maria-label[31m=[32m"Notifications, 2 new"[31m
+              [33mclass[31m=[32m"icon-btn"[31m
+            [36m>[31m
+              [36m<svg[31m
+                [33mclass[31m=[32m"lucide lucide-bell"[31m
+                [33mfill[31m=[32m"none"[31m
+                [33mheight[31m=[32m"20"[31m
+                [33mstroke[31m=[32m"currentColor"[31m
+                [33mstroke-linecap[31m=[32m"round"[31m
+                [33mstroke-linejoin[31m=[32m"round"[31m
+                [33mstroke-width[31m=[32m"2"[31m
+                [33mviewBox[31m=[32m"0 0 24 24"[31m
+                [33mwidth[31m=[32m"20"[31m
+                [33mxmlns[31m=[32m"http://www.w3.org/2000/svg"[31m
+              [36m>[31m
+                [36m<path[31m
+                  [33md[31m=[32m"M10.268 21a2 2 0 0 0 3.464 0"[31m
+                [36m/>[31m
+                [36m<path[31m
+                  [33md[31m=[32m"M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326"[31m
+                [36m/>[31m
+              [36m</svg>[31m
+              [36m<span[31m
+                [33maria-hidden[31m=[32m"true"[31m
+                [33mclass[31m=[32m"dot"[31m
+              [36m/>[31m
+            [36m</button>[31m
+          [36m</div>[31m
+          [36m<a[31m
+            [33maria-label[31m=[32m"Profile"[31m
+            [33mclass[31m=[32m"avatar"[31m
+            [33mhref[31m=[32m"/profile"[31m
+          [36m>[31m
+            [36m<svg[31m
+              [33mclass[31m=[32m"lucide lucide-user"[31m
+              [33mfill[31m=[32m"none"[31m
+              [33mheight[31m=[32m"20"[31m
+              [33mstroke[31m=[32m"currentColor"[31m
+              [33mstroke-linecap[31m=[32m"round"[31m
+              [33mstroke-linejoin[31m=[32m"round"[31m
+              [33mstroke-width[31m=[32m"2"[31m
+              [33mviewBox[31m=[32m"0 0 24 24"[31m
+              [33mwidth[31m=[32m"20"[31m
+              [33mxmlns[31m=[32m"http://www.w3.org/2000/svg"[31m
+            [36m>[31m
+              [36m<path[31m
+                [33md[31m=[32m"M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"[31m
+              [36m/>[31m
+              [36m<circle[31m
+                [33mcx[31m=[32m"12"[31m
+                [33mcy[31m=[32m"7"[31m
+                [33mr[31m=[32m"4"[31m
+              [36m/>[31m
+            [36m</svg>[31m
+          [36m</a>[31m
+          [36m<button[31m
+            [33maria-label[31m=[32m"Sign out"[31m
+            [33mclass[31m=[32m"icon-btn"[31m
+          [36m>[31m
+            [36m<svg[31m
+              [33mclass[31m=[32m"lucide lucide-log-out"[31m
+              [33mfill[31m=[32m"none"[31m
+              [33mheight[31m=[32m"20"[31m
+              [33mstroke[31m=[32m"currentColor"[31m
+              [33mstroke-linecap[31m=[32m"round"[31m
+              [33mstroke-linejoin[31m=[32m"round"[31m
+              [33mstroke-width[31m=[32m"2"[31m
+              [33mviewBox[31m=[32m"0 0 24 24"[31m
+              [33mwidth[31m=[32m"20"[31m
+              [33mxmlns[31m=[32m"http://www.w3.org/2000/svg"[31m
+            [36m>[31m
+              [36m<path[31m
+                [33md[31m=[32m"M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"[31m
+              [36m/>[31m
+              [36m<polyline[31m
+                [33mpoints[31m=[32m"16 17 21 12 16 7"[31m
+              [36m/>[31m
+              [36m<line[31m
+                [33mx1[31m=[32m"21"[31m
+                [33mx2[31m=[32m"9"[31m
+                [33my1[31m=[32m"12"[31m
+                [33my2[31m=[32m"12"[31m
+    ...
+
+Ignored nodes: comments, script, style
+[36m<body>[31m
+  [36m<div>[31m
+    [36m<div[31m
+      [33mclass[31m=[32m"app"[31m
+    [36m>[31m
+      [36m<a[31m
+        [33mclass[31m=[32m"skip-link"[31m
+        [33mhref[31m=[32m"#main"[31m
+      [36m>[31m
+        [0mSkip to content[0m
+      [36m</a>[31m
+      [36m<header[31m
+        [33mclass[31m=[32m"header"[31m
+      [36m>[31m
+        [36m<a[31m
+          [33mclass[31m=[32m"brand"[31m
+          [33mhref[31m=[32m"/dashboard"[31m
+        [36m>[31m
+          [36m<span[31m
+            [33mclass[31m=[32m"logo"[31m
+          [36m>[31m
+            [36m<svg[31m
+              [33mclass[31m=[32m"lucide lucide-code-xml"[31m
+              [33mfill[31m=[32m"none"[31m
+              [33mheight[31m=[32m"24"[31m
+              [33mstroke[31m=[32m"currentColor"[31m
+              [33mstroke-linecap[31m=[32m"round"[31m
+              [33mstroke-linejoin[31m=[32m"round"[31m
+              [33mstroke-width[31m=[32m"2"[31m
+              [33mviewBox[31m=[32m"0 0 24 24"[31m
+              [33mwidth[31m=[32m"24"[31m
+              [33mxmlns[31m=[32m"http://www.w3.org/2000/svg"[31m
+            [36m>[31m
+              [36m<path[31m
+                [33md[31m=[32m"m18 16 4-4-4-4"[31m
+              [36m/>[31m
+              [36m<path[31m
+                [33md[31m=[32m"m6 8-4 4 4 4"[31m
+              [36m/>[31m
+              [36m<path[31m
+                [33md[31m=[32m"m14.5 4-5 16"[31m
+              [36m/>[31m
+            [36m</svg>[31m
+          [36m</span>[31m
+          [36m<span>[31m
+            [36m<span[31m
+              [33mclass[31m=[32m"brand-name"[31m
+            [36m>[31m
+              [0mRedcap[0m
+            [36m</span>[31m
+            [36m<span[31m
+              [33mclass[31m=[32m"brand-tagline"[31m
+            [36m>[31m
+              [0mLearn, practise, improve[0m
+            [36m</span>[31m
+          [36m</span>[31m
+        [36m</a>[31m
+        [36m<div[31m
+          [33mclass[31m=[32m"header-actions"[31m
+        [36m>[31m
+          [36m<button[31m
+            [33maria-label[31m=[32m"Switch to dark mode"[31m
+            [33mclass[31m=[32m"icon-btn"[31m
+          [36m>[31m
+            [36m<svg[31m
+              [33mclass[31m=[32m"lucide lucide-moon"[31m
+              [33mfill[31m=[32m"none"[31m
+              [33mheight[31m=[32m"20"[31m
+              [33mstroke[31m=[32m"currentColor"[31m
+              [33mstroke-linecap[31m=[32m"round"[31m
+              [33mstroke-linejoin[31m=[32m"round"[31m
+              [33mstroke-width[31m=[32m"2"[31m
+              [33mviewBox[31m=[32m"0 0 24 24"[31m
+              [33mwidth[31m=[32m"20"[31m
+              [33mxmlns[31m=[32m"http://www.w3.org/2000/svg"[31m
+            [36m>[31m
+              [36m<path[31m
+                [33md[31m=[32m"M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"[31m
+              [36m/>[31m
+            [36m</svg>[31m
+          [36m</button>[31m
+          [36m<div[31m
+            [33mclass[31m=[32m"popover-wrap"[31m
+          [36m>[31m
+            [36m<button[31m
+              [33maria-expanded[31m=[32m"false"[31m
+              [33maria-label[31m=[32m"Notifications, 2 new"[31m
+              [33mclass[31m=[32m"icon-btn"[31m
+            [36m>[31m
+              [36m<svg[31m
+                [33mclass[31m=[32m"lucide lucide-bell"[31m
+                [33mfill[31m=[32m"none"[31m
+                [33mheight[31m=[32m"20"[31m
+                [33mstroke[31m=[32m"currentColor"[31m
+                [33mstroke-linecap[31m=[32m"round"[31m
+                [33mstroke-linejoin[31m=[32m"round"[31m
+                [33mstroke-width[31m=[32m"2"[31m
+                [33mviewBox[31m=[32m"0 0 24 24"[31m
+                [33mwidth[31m=[32m"20"[31m
+                [33mxmlns[31m=[32m"http://www.w3.org/2000/svg"[31m
+              [36m>[31m
+                [36m<path[31m
+                  [33md[31m=[32m"M10.268 21a2 2 0 0 0 3.464 0"[31m
+                [36m/>[31m
+                [36m<path[31m
+                  [33md[31m=[32m"M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326"[31m
+                [36m/>[31m
+              [36m</svg>[31m
+              [36m<span[31m
+                [33maria-hidden[31m=[32m"true"[31m
+                [33mclass[31m=[32m"dot"[31m
+              [36m/>[31m
+            [36m</button>[31m
+          [36m</div>[31m
+          [36m<a[31m
+            [33maria-label[31m=[32m"Profile"[31m
+            [33mclass[31m=[32m"avatar"[31m
+            [33mhref[31m=[32m"/profile"[31m
+          [36m>[31m
+            [36m<svg[31m
+              [33mclass[31m=[32m"lucide lucide-user"[31m
+              [33mfill[31m=[32m"none"[31m
+              [33mheight[31m=[32m"20"[31m
+              [33mstroke[31m=[32m"currentColor"[31m
+              [33mstroke-linecap[31m=[32m"round"[31m
+              [33mstroke-linejoin[31m=[32m"round"[31m
+              [33mstroke-width[31m=[32m"2"[31m
+              [33mviewBox[31m=[32m"0 0 24 24"[31m
+              [33mwidth[31m=[32m"20"[31m
+              [33mxmlns[31m=[32m"http://www.w3.org/2000/svg"[31m
+            [36m>[31m
+              [36m<path[31m
+                [33md[31m=[32m"M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"[31m
+              [36m/>[31m
+              [36m<circle[31m
+                [33mcx[31m=[32m"12"[31m
+                [33mcy[31m=[32m"7"[31m
+                [33mr[31m=[32m"4"[31m
+              [36m/>[31m
+            [36m</svg>[31m
+          [36m</a>[31m
+          [36m<button[31m
+            [33maria-label[31m=[32m"Sign out"[31m
+            [33mclass[31m=[32m"icon-btn"[31m
+          [36m>[31m
+            [36m<svg[31m
+              [33mclass[31m=[32m"lucide lucide-log-out"[31m
+              [33mfill[31m=[32m"none"[31m
+              [33mheight[31m=[32m"20"[31m
+              [33mstroke[31m=[32m"currentColor"[31m
+              [33mstroke-linecap[31m=[32m"round"[31m
+              [33mstroke-linejoin[31m=[32m"round"[31m
+              [33mstroke-width[31m=[32m"2"[31m
+              [33mviewBox[31m=[32m"0 0 24 24"[31m
+              [33mwidth[31m=[32m"20"[31m
+              [33mxmlns[31m=[32m"http://www.w3.org/2000/svg"[31m
+            [36m>[31m
+              [36m<path[31m
+                [33md[31m=[32m"M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"[31m
+              [36m/>[31m
+              [36m<polyline[31m
+                [33mpoints[31m=[32m"16 17 21 12 16 7"[31m
+              [36m/>[31m
+              [36m<line[31m
+                [33mx1[31m=[32m"21"[31m
+                [33mx2[31m=[32m"9"[31m
+                [33my1[31m=[32m"12"[31m
+                [33my2[31m=[32m"12"[31m
+    ...[39m
+   [33m[2mΓ£ô[22m[39m register and log in[2m > [22mexplains when no account exists for the email [33m539[2mms[22m[39m
+ [31mΓ¥»[39m src/Practice.test.tsx [2m([22m[2m5 tests[22m[2m | [22m[31m5 failed[39m[2m)[22m[33m 20101[2mms[22m[39m
+[31m   [31m├ù[31m Practice quiz flow[2m > [22mmarks a correct answer as solved[33m 4042[2mms[22m[31m[39m
+[31m     ΓåÆ Unable to find role="radio" and name "def"
+
+Ignored nodes: comments, script, style
+[36m<body>[31m
+  [36m<div>[31m
+    [36m<div[31m
+      [33mclass[31m=[32m"app"[31m
+    [36m>[31m
+      [36m<a[31m
+        [33mclass[31m=[32m"skip-link"[31m
+        [33mhref[31m=[32m"#main"[31m
+      [36m>[31m
+        [0mSkip to content[0m
+      [36m</a>[31m
+      [36m<header[31m
+        [33mclass[31m=[32m"header"[31m
+      [36m>[31m
+        [36m<a[31m
+          [33mclass[31m=[32m"brand"[31m
+          [33mhref[31m=[32m"/"[31m
+        [36m>[31m
+          [36m<span[31m
+            [33mclass[31m=[32m"logo"[31m
+          [36m>[31m
+            [36m<svg[31m
+              [33mclass[31m=[32m"lucide lucide-code-xml"[31m
+              [33mfill[31m=[32m"none"[31m
+              [33mheight[31m=[32m"24"[31m
+              [33mstroke[31m=[32m"currentColor"[31m
+              [33mstroke-linecap[31m=[32m"round"[31m
+              [33mstroke-linejoin[31m=[32m"round"[31m
+              [33mstroke-width[31m=[32m"2"[31m
+              [33mviewBox[31m=[32m"0 0 24 24"[31m
+              [33mwidth[31m=[32m"24"[31m
+              [33mxmlns[31m=[32m"http://www.w3.org/2000/svg"[31m
+            [36m>[31m
+              [36m<path[31m
+                [33md[31m=[32m"m18 16 4-4-4-4"[31m
+              [36m/>[31m
+              [36m<path[31m
+                [33md[31m=[32m"m6 8-4 4 4 4"[31m
+              [36m/>[31m
+              [36m<path[31m
+                [33md[31m=[32m"m14.5 4-5 16"[31m
+              [36m/>[31m
+            [36m</svg>[31m
+          [36m</span>[31m
+          [36m<span>[31m
+            [36m<span[31m
+              [33mclass[31m=[32m"brand-name"[31m
+            [36m>[31m
+              [0mRedcap[0m
+            [36m</span>[31m
+            [36m<span[31m
+              [33mclass[31m=[32m"brand-tagline"[31m
+            [36m>[31m
+              [0mLearn, practise, improve[0m
+            [36m</span>[31m
+          [36m</span>[31m
+        [36m</a>[31m
+        [36m<div[31m
+          [33mclass[31m=[32m"header-actions"[31m
+        [36m>[31m
+          [36m<button[31m
+            [33maria-label[31m=[32m"Switch to dark mode"[31m
+            [33mclass[31m=[32m"icon-btn"[31m
+          [36m>[31m
+            [36m<svg[31m
+              [33mclass[31m=[32m"lucide lucide-moon"[31m
+              [33mfill[31m=[32m"none"[31m
+              [33mheight[31m=[32m"20"[31m
+              [33mstroke[31m=[32m"currentColor"[31m
+              [33mstroke-linecap[31m=[32m"round"[31m
+              [33mstroke-linejoin[31m=[32m"round"[31m
+              [33mstroke-width[31m=[32m"2"[31m
+              [33mviewBox[31m=[32m"0 0 24 24"[31m
+              [33mwidth[31m=[32m"20"[31m
+              [33mxmlns[31m=[32m"http://www.w3.org/2000/svg"[31m
+            [36m>[31m
+              [36m<path[31m
+                [33md[31m=[32m"M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"[31m
+              [36m/>[31m
+            [36m</svg>[31m
+          [36m</button>[31m
+          [36m<a[31m
+            [33mclass[31m=[32m"btn btn-secondary btn-sm"[31m
+            [33mhref[31m=[32m"/login"[31m
+          [36m>[31m
+            [0mLog in[0m
+          [36m</a>[31m
+          [36m<a[31m
+            [33mclass[31m=[32m"btn btn-primary btn-sm"[31m
+            [33mhref[31m=[32m"/register"[31m
+          [36m>[31m
+            [0mSign up[0m
+          [36m</a>[31m
+        [36m</div>[31m
+      [36m</header>[31m
+      [36m<main[31m
+        [33mclass[31m=[32m"public-main"[31m
+        [33mid[31m=[32m"main"[31m
+      [36m>[31m
+        [36m<section[31m
+          [33mclass[31m=[32m"card auth-card stack"[31m
+        [36m>[31m
+          [36m<h1[31m
+            [33mclass[31m=[32m"page-title"[31m
+          [36m>[31m
+            [0mLog in[0m
+          [36m</h1>[31m
+          [36m<p[31m
+            [33mclass[31m=[32m"muted"[31m
+          [36m>[31m
+            [0mWelcome back. Log in to continue learning.[0m
+          [36m</p>[31m
+          [36m<form[31m
+            [33mclass[31m=[32m"form"[31m
+            [33mnovalidate[31m=[32m""[31m
+          [36m>[31m
+            [36m<div[31m
+              [33mclass[31m=[32m"field"[31m
+            [36m>[31m
+              [36m<label[31m
+                [33mfor[31m=[32m"email"[31m
+              [36m>[31m
+                [0mEmail[0m
+              [36m</label>[31m
+              [36m<input[31m
+                [33mautocomplete[31m=[32m"email"[31m
+                [33mclass[31m=[32m"input"[31m
+                [33mid[31m=[32m"email"[31m
+                [33mtype[31m=[32m"email"[31m
+                [33mvalue[31m=[32m""[31m
+              [36m/>[31m
+            [36m</div>[31m
+            [36m<div[31m
+              [33mclass[31m=[32m"field"[31m
+            [36m>[31m
+              [36m<label[31m
+                [33mfor[31m=[32m"password"[31m
+              [36m>[31m
+                [0mPassword[0m
+              [36m</label>[31m
+              [36m<input[31m
+                [33mautocomplete[31m=[32m"current-password"[31m
+                [33mclass[31m=[32m"input"[31m
+                [33mid[31m=[32m"password"[31m
+                [33mtype[31m=[32m"password"[31m
+                [33mvalue[31m=[32m""[31m
+              [36m/>[31m
+            [36m</div>[31m
+            [36m<div[31m
+              [33mclass[31m=[32m"button-row"[31m
+            [36m>[31m
+              [36m<button[31m
+                [33mclass[31m=[32m"btn btn-primary btn-block"[31m
+                [33mtype[31m=[32m"submit"[31m
+              [36m>[31m
+                [0mLog in[0m
+              [36m</button>[31m
+            [36m</div>[31m
+          [36m</form>[31m
+          [36m<div[31m
+            [33mclass[31m=[32m"auth-links small"[31m
+          [36m>[31m
+            [36m<a[31m
+              [33mhref[31m=[32m"/forgot-password"[31m
+            [36m>[31m
+              [0mForgot your password?[0m
+            [36m</a>[31m
+            [36m<span>[31m
+              [0mNew here? [0m
+              [36m<a[31m
+                [33mhref[31m=[32m"/register"[31m
+              [36m>[31m
+                [0mCreate an account[0m
+              [36m</a>[31m
+            [36m</span>[31m
+          [36m</div>[31m
+        [36m</section>[31m
+      [36m</main>[31m
+      [36m<footer[31m
+        [33mclass[31m=[32m"footer"[31m
+      [36m>[31m
+        [36m<span>[31m
+          [0m┬⌐ [0m
+          [0m2026[0m
+          [0m [0m
+          [0mRedcap[0m
+        [36m</span>[31m
+        [36m<span>[31m
+          [0mLearn, practise, improve[0m
+        [36m</span>[31m
+      [36m</footer>[31m
+    [36m</div>[31m
+    [36m<div[31m
+      [33maria-live[31m=[32m"polite"[31m
+      [33mclass[31m=[32m"toast-region"[31m
+      [33mrole[31m=[32m"status"[31m
+    [36m/>[31m
+  [36m</div>[31m
+[36m</body>[31m
+
+Ignored nodes: comments, script, style
+[36m<body>[31m
+  [36m<div>[31m
+    [36m<div[31m
+      [33mclass[31m=[32m"app"[31m
+    [36m>[31m
+      [36m<a[31m
+        [33mclass[31m=[32m"skip-link"[31m
+        [33mhref[31m=[32m"#main"[31m
+      [36m>[31m
+        [0mSkip to content[0m
+      [36m</a>[31m
+      [36m<header[31m
+        [33mclass[31m=[32m"header"[31m
+      [36m>[31m
+        [36m<a[31m
+          [33mclass[31m=[32m"brand"[31m
+          [33mhref[31m=[32m"/"[31m
+        [36m>[31m
+          [36m<span[31m
+            [33mclass[31m=[32m"logo"[31m
+          [36m>[31m
+            [36m<svg[31m
+              [33mclass[31m=[32m"lucide lucide-code-xml"[31m
+              [33mfill[31m=[32m"none"[31m
+              [33mheight[31m=[32m"24"[31m
+              [33mstroke[31m=[32m"currentColor"[31m
+              [33mstroke-linecap[31m=[32m"round"[31m
+              [33mstroke-linejoin[31m=[32m"round"[31m
+              [33mstroke-width[31m=[32m"2"[31m
+              [33mviewBox[31m=[32m"0 0 24 24"[31m
+              [33mwidth[31m=[32m"24"[31m
+              [33mxmlns[31m=[32m"http://www.w3.org/2000/svg"[31m
+            [36m>[31m
+              [36m<path[31m
+                [33md[31m=[32m"m18 16 4-4-4-4"[31m
+              [36m/>[31m
+              [36m<path[31m
+                [33md[31m=[32m"m6 8-4 4 4 4"[31m
+              [36m/>[31m
+              [36m<path[31m
+                [33md[31m=[32m"m14.5 4-5 16"[31m
+              [36m/>[31m
+            [36m</svg>[31m
+          [36m</span>[31m
+          [36m<span>[31m
+            [36m<span[31m
+              [33mclass[31m=[32m"brand-name"[31m
+            [36m>[31m
+              [0mRedcap[0m
+            [36m</span>[31m
+            [36m<span[31m
+              [33mclass[31m=[32m"brand-tagline"[31m
+            [36m>[31m
+              [0mLearn, practise, improve[0m
+            [36m</span>[31m
+          [36m</span>[31m
+        [36m</a>[31m
+        [36m<div[31m
+          [33mclass[31m=[32m"header-actions"[31m
+        [36m>[31m
+          [36m<button[31m
+            [33maria-label[31m=[32m"Switch to dark mode"[31m
+            [33mclass[31m=[32m"icon-btn"[31m
+          [36m>[31m
+            [36m<svg[31m
+              [33mclass[31m=[32m"lucide lucide-moon"[31m
+              [33mfill[31m=[32m"none"[31m
+              [33mheight[31m=[32m"20"[31m
+              [33mstroke[31m=[32m"currentColor"[31m
+              [33mstroke-linecap[31m=[32m"round"[31m
+              [33mstroke-linejoin[31m=[32m"round"[31m
+              [33mstroke-width[31m=[32m"2"[31m
+              [33mviewBox[31m=[32m"0 0 24 24"[31m
+              [33mwidth[31m=[32m"20"[31m
+              [33mxmlns[31m=[32m"http://www.w3.org/2000/svg"[31m
+            [36m>[31m
+              [36m<path[31m
+                [33md[31m=[32m"M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"[31m
+              [36m/>[31m
+            [36m</svg>[31m
+          [36m</button>[31m
+          [36m<a[31m
+            [33mclass[31m=[32m"btn btn-secondary btn-sm"[31m
+            [33mhref[31m=[32m"/login"[31m
+          [36m>[31m
+            [0mLog in[0m
+          [36m</a>[31m
+          [36m<a[31m
+            [33mclass[31m=[32m"btn btn-primary btn-sm"[31m
+            [33mhref[31m=[32m"/register"[31m
+          [36m>[31m
+            [0mSign up[0m
+          [36m</a>[31m
+        [36m</div>[31m
+      [36m</header>[31m
+      [36m<main[31m
+        [33mclass[31m=[32m"public-main"[31m
+        [33mid[31m=[32m"main"[31m
+      [36m>[31m
+        [36m<section[31m
+          [33mclass[31m=[32m"card auth-card stack"[31m
+        [36m>[31m
+          [36m<h1[31m
+            [33mclass[31m=[32m"page-title"[31m
+          [36m>[31m
+            [0mLog in[0m
+          [36m</h1>[31m
+          [36m<p[31m
+            [33mclass[31m=[32m"muted"[31m
+          [36m>[31m
+            [0mWelcome back. Log in to continue learning.[0m
+          [36m</p>[31m
+          [36m<form[31m
+            [33mclass[31m=[32m"form"[31m
+            [33mnovalidate[31m=[32m""[31m
+          [36m>[31m
+            [36m<div[31m
+              [33mclass[31m=[32m"field"[31m
+            [36m>[31m
+              [36m<label[31m
+                [33mfor[31m=[32m"email"[31m
+              [36m>[31m
+                [0mEmail[0m
+              [36m</label>[31m
+              [36m<input[31m
+                [33mautocomplete[31m=[32m"email"[31m
+                [33mclass[31m=[32m"input"[31m
+                [33mid[31m=[32m"email"[31m
+                [33mtype[31m=[32m"email"[31m
+                [33mvalue[31m=[32m""[31m
+              [36m/>[31m
+            [36m</div>[31m
+            [36m<div[31m
+              [33mclass[31m=[32m"field"[31m
+            [36m>[31m
+              [36m<label[31m
+                [33mfor[31m=[32m"password"[31m
+              [36m>[31m
+                [0mPassword[0m
+              [36m</label>[31m
+              [36m<input[31m
+                [33mautocomplete[31m=[32m"current-password"[31m
+                [33mclass[31m=[32m"input"[31m
+                [33mid[31m=[32m"password"[31m
+                [33mtype[31m=[32m"password"[31m
+                [33mvalue[31m=[32m""[31m
+              [36m/>[31m
+            [36m</div>[31m
+            [36m<div[31m
+              [33mclass[31m=[32m"button-row"[31m
+            [36m>[31m
+              [36m<button[31m
+                [33mclass[31m=[32m"btn btn-primary btn-block"[31m
+                [33mtype[31m=[32m"submit"[31m
+              [36m>[31m
+                [0mLog in[0m
+              [36m</button>[31m
+            [36m</div>[31m
+          [36m</form>[31m
+          [36m<div[31m
+            [33mclass[31m=[32m"auth-links small"[31m
+          [36m>[31m
+            [36m<a[31m
+              [33mhref[31m=[32m"/forgot-password"[31m
+            [36m>[31m
+              [0mForgot your password?[0m
+            [36m</a>[31m
+            [36m<span>[31m
+              [0mNew here? [0m
+              [36m<a[31m
+                [33mhref[31m=[32m"/register"[31m
+              [36m>[31m
+                [0mCreate an account[0m
+              [36m</a>[31m
+            [36m</span>[31m
+          [36m</div>[31m
+        [36m</section>[31m
+      [36m</main>[31m
+      [36m<footer[31m
+        [33mclass[31m=[32m"footer"[31m
+      [36m>[31m
+        [36m<span>[31m
+          [0m┬⌐ [0m
+          [0m2026[0m
+          [0m [0m
+          [0mRedcap[0m
+        [36m</span>[31m
+        [36m<span>[31m
+          [0mLearn, practise, improve[0m
+        [36m</span>[31m
+      [36m</footer>[31m
+    [36m</div>[31m
+    [36m<div[31m
+      [33maria-live[31m=[32m"polite"[31m
+      [33mclass[31m=[32m"toast-region"[31m
+      [33mrole[31m=[32m"status"[31m
+    [36m/>[31m
+  [36m</div>[31m
+[36m</body>[31m[39m
+[31m   [31m├ù[31m Practice quiz flow[2m > [22msays not quite for a wrong answer[33m 4010[2mms[22m[31m[39m
+[31m     ΓåÆ Unable to find role="radio" and name "func"
+
+Ignored nodes: comments, script, style
+[36m<body>[31m
+  [36m<div>[31m
+    [36m<div[31m
+      [33mclass[31m=[32m"app"[31m
+    [36m>[31m
+      [36m<a[31m
+        [33mclass[31m=[32m"skip-link"[31m
+        [33mhref[31m=[32m"#main"[31m
+      [36m>[31m
+        [0mSkip to content[0m
+      [36m</a>[31m
+      [36m<header[31m
+        [33mclass[31m=[32m"header"[31m
+      [36m>[31m
+        [36m<a[31m
+          [33mclass[31m=[32m"brand"[31m
+          [33mhref[31m=[32m"/"[31m
+        [36m>[31m
+          [36m<span[31m
+            [33mclass[31m=[32m"logo"[31m
+          [36m>[31m
+            [36m<svg[31m
+              [33mclass[31m=[32m"lucide lucide-code-xml"[31m
+              [33mfill[31m=[32m"none"[31m
+              [33mheight[31m=[32m"24"[31m
+              [33mstroke[31m=[32m"currentColor"[31m
+              [33mstroke-linecap[31m=[32m"round"[31m
+              [33mstroke-linejoin[31m=[32m"round"[31m
+              [33mstroke-width[31m=[32m"2"[31m
+              [33mviewBox[31m=[32m"0 0 24 24"[31m
+              [33mwidth[31m=[32m"24"[31m
+              [33mxmlns[31m=[32m"http://www.w3.org/2000/svg"[31m
+            [36m>[31m
+              [36m<path[31m
+                [33md[31m=[32m"m18 16 4-4-4-4"[31m
+              [36m/>[31m
+              [36m<path[31m
+                [33md[31m=[32m"m6 8-4 4 4 4"[31m
+              [36m/>[31m
+              [36m<path[31m
+                [33md[31m=[32m"m14.5 4-5 16"[31m
+              [36m/>[31m
+            [36m</svg>[31m
+          [36m</span>[31m
+          [36m<span>[31m
+            [36m<span[31m
+              [33mclass[31m=[32m"brand-name"[31m
+            [36m>[31m
+              [0mRedcap[0m
+            [36m</span>[31m
+            [36m<span[31m
+              [33mclass[31m=[32m"brand-tagline"[31m
+            [36m>[31m
+              [0mLearn, practise, improve[0m
+            [36m</span>[31m
+          [36m</span>[31m
+        [36m</a>[31m
+        [36m<div[31m
+          [33mclass[31m=[32m"header-actions"[31m
+        [36m>[31m
+          [36m<button[31m
+            [33maria-label[31m=[32m"Switch to dark mode"[31m
+            [33mclass[31m=[32m"icon-btn"[31m
+          [36m>[31m
+            [36m<svg[31m
+              [33mclass[31m=[32m"lucide lucide-moon"[31m
+              [33mfill[31m=[32m"none"[31m
+              [33mheight[31m=[32m"20"[31m
+              [33mstroke[31m=[32m"currentColor"[31m
+              [33mstroke-linecap[31m=[32m"round"[31m
+              [33mstroke-linejoin[31m=[32m"round"[31m
+              [33mstroke-width[31m=[32m"2"[31m
+              [33mviewBox[31m=[32m"0 0 24 24"[31m
+              [33mwidth[31m=[32m"20"[31m
+              [33mxmlns[31m=[32m"http://www.w3.org/2000/svg"[31m
+            [36m>[31m
+              [36m<path[31m
+                [33md[31m=[32m"M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"[31m
+              [36m/>[31m
+            [36m</svg>[31m
+          [36m</button>[31m
+          [36m<a[31m
+            [33mclass[31m=[32m"btn btn-secondary btn-sm"[31m
+            [33mhref[31m=[32m"/login"[31m
+          [36m>[31m
+            [0mLog in[0m
+          [36m</a>[31m
+          [36m<a[31m
+            [33mclass[31m=[32m"btn btn-primary btn-sm"[31m
+            [33mhref[31m=[32m"/register"[31m
+          [36m>[31m
+            [0mSign up[0m
+          [36m</a>[31m
+        [36m</div>[31m
+      [36m</header>[31m
+      [36m<main[31m
+        [33mclass[31m=[32m"public-main"[31m
+        [33mid[31m=[32m"main"[31m
+      [36m>[31m
+        [36m<section[31m
+          [33mclass[31m=[32m"card auth-card stack"[31m
+        [36m>[31m
+          [36m<h1[31m
+            [33mclass[31m=[32m"page-title"[31m
+          [36m>[31m
+            [0mLog in[0m
+          [36m</h1>[31m
+          [36m<p[31m
+            [33mclass[31m=[32m"muted"[31m
+          [36m>[31m
+            [0mWelcome back. Log in to continue learning.[0m
+          [36m</p>[31m
+          [36m<form[31m
+            [33mclass[31m=[32m"form"[31m
+            [33mnovalidate[31m=[32m""[31m
+          [36m>[31m
+            [36m<div[31m
+              [33mclass[31m=[32m"field"[31m
+            [36m>[31m
+              [36m<label[31m
+                [33mfor[31m=[32m"email"[31m
+              [36m>[31m
+                [0mEmail[0m
+              [36m</label>[31m
+              [36m<input[31m
+                [33mautocomplete[31m=[32m"email"[31m
+                [33mclass[31m=[32m"input"[31m
+                [33mid[31m=[32m"email"[31m
+                [33mtype[31m=[32m"email"[31m
+                [33mvalue[31m=[32m""[31m
+              [36m/>[31m
+            [36m</div>[31m
+            [36m<div[31m
+              [33mclass[31m=[32m"field"[31m
+            [36m>[31m
+              [36m<label[31m
+                [33mfor[31m=[32m"password"[31m
+              [36m>[31m
+                [0mPassword[0m
+              [36m</label>[31m
+              [36m<input[31m
+                [33mautocomplete[31m=[32m"current-password"[31m
+                [33mclass[31m=[32m"input"[31m
+                [33mid[31m=[32m"password"[31m
+                [33mtype[31m=[32m"password"[31m
+                [33mvalue[31m=[32m""[31m
+              [36m/>[31m
+            [36m</div>[31m
+            [36m<div[31m
+              [33mclass[31m=[32m"button-row"[31m
+            [36m>[31m
+              [36m<button[31m
+                [33mclass[31m=[32m"btn btn-primary btn-block"[31m
+                [33mtype[31m=[32m"submit"[31m
+              [36m>[31m
+                [0mLog in[0m
+              [36m</button>[31m
+            [36m</div>[31m
+          [36m</form>[31m
+          [36m<div[31m
+            [33mclass[31m=[32m"auth-links small"[31m
+          [36m>[31m
+            [36m<a[31m
+              [33mhref[31m=[32m"/forgot-password"[31m
+            [36m>[31m
+              [0mForgot your password?[0m
+            [36m</a>[31m
+            [36m<span>[31m
+              [0mNew here? [0m
+              [36m<a[31m
+                [33mhref[31m=[32m"/register"[31m
+              [36m>[31m
+                [0mCreate an account[0m
+              [36m</a>[31m
+            [36m</span>[31m
+          [36m</div>[31m
+        [36m</section>[31m
+      [36m</main>[31m
+      [36m<footer[31m
+        [33mclass[31m=[32m"footer"[31m
+      [36m>[31m
+        [36m<span>[31m
+          [0m┬⌐ [0m
+          [0m2026[0m
+          [0m [0m
+          [0mRedcap[0m
+        [36m</span>[31m
+        [36m<span>[31m
+          [0mLearn, practise, improve[0m
+        [36m</span>[31m
+      [36m</footer>[31m
+    [36m</div>[31m
+    [36m<div[31m
+      [33maria-live[31m=[32m"polite"[31m
+      [33mclass[31m=[32m"toast-region"[31m
+      [33mrole[31m=[32m"status"[31m
+    [36m/>[31m
+  [36m</div>[31m
+[36m</body>[31m
+
+Ignored nodes: comments, script, style
+[36m<body>[31m
+  [36m<div>[31m
+    [36m<div[31m
+      [33mclass[31m=[32m"app"[31m
+    [36m>[31m
+      [36m<a[31m
+        [33mclass[31m=[32m"skip-link"[31m
+        [33mhref[31m=[32m"#main"[31m
+      [36m>[31m
+        [0mSkip to content[0m
+      [36m</a>[31m
+      [36m<header[31m
+        [33mclass[31m=[32m"header"[31m
+      [36m>[31m
+        [36m<a[31m
+          [33mclass[31m=[32m"brand"[31m
+          [33mhref[31m=[32m"/"[31m
+        [36m>[31m
+          [36m<span[31m
+            [33mclass[31m=[32m"logo"[31m
+          [36m>[31m
+            [36m<svg[31m
+              [33mclass[31m=[32m"lucide lucide-code-xml"[31m
+              [33mfill[31m=[32m"none"[31m
+              [33mheight[31m=[32m"24"[31m
+              [33mstroke[31m=[32m"currentColor"[31m
+              [33mstroke-linecap[31m=[32m"round"[31m
+              [33mstroke-linejoin[31m=[32m"round"[31m
+              [33mstroke-width[31m=[32m"2"[31m
+              [33mviewBox[31m=[32m"0 0 24 24"[31m
+              [33mwidth[31m=[32m"24"[31m
+              [33mxmlns[31m=[32m"http://www.w3.org/2000/svg"[31m
+            [36m>[31m
+              [36m<path[31m
+                [33md[31m=[32m"m18 16 4-4-4-4"[31m
+              [36m/>[31m
+              [36m<path[31m
+                [33md[31m=[32m"m6 8-4 4 4 4"[31m
+              [36m/>[31m
+              [36m<path[31m
+                [33md[31m=[32m"m14.5 4-5 16"[31m
+              [36m/>[31m
+            [36m</svg>[31m
+          [36m</span>[31m
+          [36m<span>[31m
+            [36m<span[31m
+              [33mclass[31m=[32m"brand-name"[31m
+            [36m>[31m
+              [0mRedcap[0m
+            [36m</span>[31m
+            [36m<span[31m
+              [33mclass[31m=[32m"brand-tagline"[31m
+            [36m>[31m
+              [0mLearn, practise, improve[0m
+            [36m</span>[31m
+          [36m</span>[31m
+        [36m</a>[31m
+        [36m<div[31m
+          [33mclass[31m=[32m"header-actions"[31m
+        [36m>[31m
+          [36m<button[31m
+            [33maria-label[31m=[32m"Switch to dark mode"[31m
+            [33mclass[31m=[32m"icon-btn"[31m
+          [36m>[31m
+            [36m<svg[31m
+              [33mclass[31m=[32m"lucide lucide-moon"[31m
+              [33mfill[31m=[32m"none"[31m
+              [33mheight[31m=[32m"20"[31m
+              [33mstroke[31m=[32m"currentColor"[31m
+              [33mstroke-linecap[31m=[32m"round"[31m
+              [33mstroke-linejoin[31m=[32m"round"[31m
+              [33mstroke-width[31m=[32m"2"[31m
+              [33mviewBox[31m=[32m"0 0 24 24"[31m
+              [33mwidth[31m=[32m"20"[31m
+              [33mxmlns[31m=[32m"http://www.w3.org/2000/svg"[31m
+            [36m>[31m
+              [36m<path[31m
+                [33md[31m=[32m"M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"[31m
+              [36m/>[31m
+            [36m</svg>[31m
+          [36m</button>[31m
+          [36m<a[31m
+            [33mclass[31m=[32m"btn btn-secondary btn-sm"[31m
+            [33mhref[31m=[32m"/login"[31m
+          [36m>[31m
+            [0mLog in[0m
+          [36m</a>[31m
+          [36m<a[31m
+            [33mclass[31m=[32m"btn btn-primary btn-sm"[31m
+            [33mhref[31m=[32m"/register"[31m
+          [36m>[31m
+            [0mSign up[0m
+          [36m</a>[31m
+        [36m</div>[31m
+      [36m</header>[31m
+      [36m<main[31m
+        [33mclass[31m=[32m"public-main"[31m
+        [33mid[31m=[32m"main"[31m
+      [36m>[31m
+        [36m<section[31m
+          [33mclass[31m=[32m"card auth-card stack"[31m
+        [36m>[31m
+          [36m<h1[31m
+            [33mclass[31m=[32m"page-title"[31m
+          [36m>[31m
+            [0mLog in[0m
+          [36m</h1>[31m
+          [36m<p[31m
+            [33mclass[31m=[32m"muted"[31m
+          [36m>[31m
+            [0mWelcome back. Log in to continue learning.[0m
+          [36m</p>[31m
+          [36m<form[31m
+            [33mclass[31m=[32m"form"[31m
+            [33mnovalidate[31m=[32m""[31m
+          [36m>[31m
+            [36m<div[31m
+              [33mclass[31m=[32m"field"[31m
+            [36m>[31m
+              [36m<label[31m
+                [33mfor[31m=[32m"email"[31m
+              [36m>[31m
+                [0mEmail[0m
+              [36m</label>[31m
+              [36m<input[31m
+                [33mautocomplete[31m=[32m"email"[31m
+                [33mclass[31m=[32m"input"[31m
+                [33mid[31m=[32m"email"[31m
+                [33mtype[31m=[32m"email"[31m
+                [33mvalue[31m=[32m""[31m
+              [36m/>[31m
+            [36m</div>[31m
+            [36m<div[31m
+              [33mclass[31m=[32m"field"[31m
+            [36m>[31m
+              [36m<label[31m
+                [33mfor[31m=[32m"password"[31m
+              [36m>[31m
+                [0mPassword[0m
+              [36m</label>[31m
+              [36m<input[31m
+                [33mautocomplete[31m=[32m"current-password"[31m
+                [33mclass[31m=[32m"input"[31m
+                [33mid[31m=[32m"password"[31m
+                [33mtype[31m=[32m"password"[31m
+                [33mvalue[31m=[32m""[31m
+              [36m/>[31m
+            [36m</div>[31m
+            [36m<div[31m
+              [33mclass[31m=[32m"button-row"[31m
+            [36m>[31m
+              [36m<button[31m
+                [33mclass[31m=[32m"btn btn-primary btn-block"[31m
+                [33mtype[31m=[32m"submit"[31m
+              [36m>[31m
+                [0mLog in[0m
+              [36m</button>[31m
+            [36m</div>[31m
+          [36m</form>[31m
+          [36m<div[31m
+            [33mclass[31m=[32m"auth-links small"[31m
+          [36m>[31m
+            [36m<a[31m
+              [33mhref[31m=[32m"/forgot-password"[31m
+            [36m>[31m
+              [0mForgot your password?[0m
+            [36m</a>[31m
+            [36m<span>[31m
+              [0mNew here? [0m
+              [36m<a[31m
+                [33mhref[31m=[32m"/register"[31m
+              [36m>[31m
+                [0mCreate an account[0m
+              [36m</a>[31m
+            [36m</span>[31m
+          [36m</div>[31m
+        [36m</section>[31m
+      [36m</main>[31m
+      [36m<footer[31m
+        [33mclass[31m=[32m"footer"[31m
+      [36m>[31m
+        [36m<span>[31m
+          [0m┬⌐ [0m
+          [0m2026[0m
+          [0m [0m
+          [0mRedcap[0m
+        [36m</span>[31m
+        [36m<span>[31m
+          [0mLearn, practise, improve[0m
+        [36m</span>[31m
+      [36m</footer>[31m
+    [36m</div>[31m
+    [36m<div[31m
+      [33maria-live[31m=[32m"polite"[31m
+      [33mclass[31m=[32m"toast-region"[31m
+      [33mrole[31m=[32m"status"[31m
+    [36m/>[31m
+  [36m</div>[31m
+[36m</body>[31m[39m
+[31m   [31m├ù[31m Practice quiz flow[2m > [22masks for an answer before checking[33m 4012[2mms[22m[31m[39m
+[31m     ΓåÆ Unable to find role="button" and name "Check answer"
+
+Ignored nodes: comments, script, style
+[36m<body>[31m
+  [36m<div>[31m
+    [36m<div[31m
+      [33mclass[31m=[32m"app"[31m
+    [36m>[31m
+      [36m<a[31m
+        [33mclass[31m=[32m"skip-link"[31m
+        [33mhref[31m=[32m"#main"[31m
+      [36m>[31m
+        [0mSkip to content[0m
+      [36m</a>[31m
+      [36m<header[31m
+        [33mclass[31m=[32m"header"[31m
+      [36m>[31m
+        [36m<a[31m
+          [33mclass[31m=[32m"brand"[31m
+          [33mhref[31m=[32m"/"[31m
+        [36m>[31m
+          [36m<span[31m
+            [33mclass[31m=[32m"logo"[31m
+          [36m>[31m
+            [36m<svg[31m
+              [33mclass[31m=[32m"lucide lucide-code-xml"[31m
+              [33mfill[31m=[32m"none"[31m
+              [33mheight[31m=[32m"24"[31m
+              [33mstroke[31m=[32m"currentColor"[31m
+              [33mstroke-linecap[31m=[32m"round"[31m
+              [33mstroke-linejoin[31m=[32m"round"[31m
+              [33mstroke-width[31m=[32m"2"[31m
+              [33mviewBox[31m=[32m"0 0 24 24"[31m
+              [33mwidth[31m=[32m"24"[31m
+              [33mxmlns[31m=[32m"http://www.w3.org/2000/svg"[31m
+            [36m>[31m
+              [36m<path[31m
+                [33md[31m=[32m"m18 16 4-4-4-4"[31m
+              [36m/>[31m
+              [36m<path[31m
+                [33md[31m=[32m"m6 8-4 4 4 4"[31m
+              [36m/>[31m
+              [36m<path[31m
+                [33md[31m=[32m"m14.5 4-5 16"[31m
+              [36m/>[31m
+            [36m</svg>[31m
+          [36m</span>[31m
+          [36m<span>[31m
+            [36m<span[31m
+              [33mclass[31m=[32m"brand-name"[31m
+            [36m>[31m
+              [0mRedcap[0m
+            [36m</span>[31m
+            [36m<span[31m
+              [33mclass[31m=[32m"brand-tagline"[31m
+            [36m>[31m
+              [0mLearn, practise, improve[0m
+            [36m</span>[31m
+          [36m</span>[31m
+        [36m</a>[31m
+        [36m<div[31m
+          [33mclass[31m=[32m"header-actions"[31m
+        [36m>[31m
+          [36m<button[31m
+            [33maria-label[31m=[32m"Switch to dark mode"[31m
+            [33mclass[31m=[32m"icon-btn"[31m
+          [36m>[31m
+            [36m<svg[31m
+              [33mclass[31m=[32m"lucide lucide-moon"[31m
+              [33mfill[31m=[32m"none"[31m
+              [33mheight[31m=[32m"20"[31m
+              [33mstroke[31m=[32m"currentColor"[31m
+              [33mstroke-linecap[31m=[32m"round"[31m
+              [33mstroke-linejoin[31m=[32m"round"[31m
+              [33mstroke-width[31m=[32m"2"[31m
+              [33mviewBox[31m=[32m"0 0 24 24"[31m
+              [33mwidth[31m=[32m"20"[31m
+              [33mxmlns[31m=[32m"http://www.w3.org/2000/svg"[31m
+            [36m>[31m
+              [36m<path[31m
+                [33md[31m=[32m"M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"[31m
+              [36m/>[31m
+            [36m</svg>[31m
+          [36m</button>[31m
+          [36m<a[31m
+            [33mclass[31m=[32m"btn btn-secondary btn-sm"[31m
+            [33mhref[31m=[32m"/login"[31m
+          [36m>[31m
+            [0mLog in[0m
+          [36m</a>[31m
+          [36m<a[31m
+            [33mclass[31m=[32m"btn btn-primary btn-sm"[31m
+            [33mhref[31m=[32m"/register"[31m
+          [36m>[31m
+            [0mSign up[0m
+          [36m</a>[31m
+        [36m</div>[31m
+      [36m</header>[31m
+      [36m<main[31m
+        [33mclass[31m=[32m"public-main"[31m
+        [33mid[31m=[32m"main"[31m
+      [36m>[31m
+        [36m<section[31m
+          [33mclass[31m=[32m"card auth-card stack"[31m
+        [36m>[31m
+          [36m<h1[31m
+            [33mclass[31m=[32m"page-title"[31m
+          [36m>[31m
+            [0mLog in[0m
+          [36m</h1>[31m
+          [36m<p[31m
+            [33mclass[31m=[32m"muted"[31m
+          [36m>[31m
+            [0mWelcome back. Log in to continue learning.[0m
+          [36m</p>[31m
+          [36m<form[31m
+            [33mclass[31m=[32m"form"[31m
+            [33mnovalidate[31m=[32m""[31m
+          [36m>[31m
+            [36m<div[31m
+              [33mclass[31m=[32m"field"[31m
+            [36m>[31m
+              [36m<label[31m
+                [33mfor[31m=[32m"email"[31m
+              [36m>[31m
+                [0mEmail[0m
+              [36m</label>[31m
+              [36m<input[31m
+                [33mautocomplete[31m=[32m"email"[31m
+                [33mclass[31m=[32m"input"[31m
+                [33mid[31m=[32m"email"[31m
+                [33mtype[31m=[32m"email"[31m
+                [33mvalue[31m=[32m""[31m
+              [36m/>[31m
+            [36m</div>[31m
+            [36m<div[31m
+              [33mclass[31m=[32m"field"[31m
+            [36m>[31m
+              [36m<label[31m
+                [33mfor[31m=[32m"password"[31m
+              [36m>[31m
+                [0mPassword[0m
+              [36m</label>[31m
+              [36m<input[31m
+                [33mautocomplete[31m=[32m"current-password"[31m
+                [33mclass[31m=[32m"input"[31m
+                [33mid[31m=[32m"password"[31m
+                [33mtype[31m=[32m"password"[31m
+                [33mvalue[31m=[32m""[31m
+              [36m/>[31m
+            [36m</div>[31m
+            [36m<div[31m
+              [33mclass[31m=[32m"button-row"[31m
+            [36m>[31m
+              [36m<button[31m
+                [33mclass[31m=[32m"btn btn-primary btn-block"[31m
+                [33mtype[31m=[32m"submit"[31m
+              [36m>[31m
+                [0mLog in[0m
+              [36m</button>[31m
+            [36m</div>[31m
+          [36m</form>[31m
+          [36m<div[31m
+            [33mclass[31m=[32m"auth-links small"[31m
+          [36m>[31m
+            [36m<a[31m
+              [33mhref[31m=[32m"/forgot-password"[31m
+            [36m>[31m
+              [0mForgot your password?[0m
+            [36m</a>[31m
+            [36m<span>[31m
+              [0mNew here? [0m
+              [36m<a[31m
+                [33mhref[31m=[32m"/register"[31m
+              [36m>[31m
+                [0mCreate an account[0m
+              [36m</a>[31m
+            [36m</span>[31m
+          [36m</div>[31m
+        [36m</section>[31m
+      [36m</main>[31m
+      [36m<footer[31m
+        [33mclass[31m=[32m"footer"[31m
+      [36m>[31m
+        [36m<span>[31m
+          [0m┬⌐ [0m
+          [0m2026[0m
+          [0m [0m
+          [0mRedcap[0m
+        [36m</span>[31m
+        [36m<span>[31m
+          [0mLearn, practise, improve[0m
+        [36m</span>[31m
+      [36m</footer>[31m
+    [36m</div>[31m
+    [36m<div[31m
+      [33maria-live[31m=[32m"polite"[31m
+      [33mclass[31m=[32m"toast-region"[31m
+      [33mrole[31m=[32m"status"[31m
+    [36m/>[31m
+  [36m</div>[31m
+[36m</body>[31m
+
+Ignored nodes: comments, script, style
+[36m<body>[31m
+  [36m<div>[31m
+    [36m<div[31m
+      [33mclass[31m=[32m"app"[31m
+    [36m>[31m
+      [36m<a[31m
+        [33mclass[31m=[32m"skip-link"[31m
+        [33mhref[31m=[32m"#main"[31m
+      [36m>[31m
+        [0mSkip to content[0m
+      [36m</a>[31m
+      [36m<header[31m
+        [33mclass[31m=[32m"header"[31m
+      [36m>[31m
+        [36m<a[31m
+          [33mclass[31m=[32m"brand"[31m
+          [33mhref[31m=[32m"/"[31m
+        [36m>[31m
+          [36m<span[31m
+            [33mclass[31m=[32m"logo"[31m
+          [36m>[31m
+            [36m<svg[31m
+              [33mclass[31m=[32m"lucide lucide-code-xml"[31m
+              [33mfill[31m=[32m"none"[31m
+              [33mheight[31m=[32m"24"[31m
+              [33mstroke[31m=[32m"currentColor"[31m
+              [33mstroke-linecap[31m=[32m"round"[31m
+              [33mstroke-linejoin[31m=[32m"round"[31m
+              [33mstroke-width[31m=[32m"2"[31m
+              [33mviewBox[31m=[32m"0 0 24 24"[31m
+              [33mwidth[31m=[32m"24"[31m
+              [33mxmlns[31m=[32m"http://www.w3.org/2000/svg"[31m
+            [36m>[31m
+              [36m<path[31m
+                [33md[31m=[32m"m18 16 4-4-4-4"[31m
+              [36m/>[31m
+              [36m<path[31m
+                [33md[31m=[32m"m6 8-4 4 4 4"[31m
+              [36m/>[31m
+              [36m<path[31m
+                [33md[31m=[32m"m14.5 4-5 16"[31m
+              [36m/>[31m
+            [36m</svg>[31m
+          [36m</span>[31m
+          [36m<span>[31m
+            [36m<span[31m
+              [33mclass[31m=[32m"brand-name"[31m
+            [36m>[31m
+              [0mRedcap[0m
+            [36m</span>[31m
+            [36m<span[31m
+              [33mclass[31m=[32m"brand-tagline"[31m
+            [36m>[31m
+              [0mLearn, practise, improve[0m
+            [36m</span>[31m
+          [36m</span>[31m
+        [36m</a>[31m
+        [36m<div[31m
+          [33mclass[31m=[32m"header-actions"[31m
+        [36m>[31m
+          [36m<button[31m
+            [33maria-label[31m=[32m"Switch to dark mode"[31m
+            [33mclass[31m=[32m"icon-btn"[31m
+          [36m>[31m
+            [36m<svg[31m
+              [33mclass[31m=[32m"lucide lucide-moon"[31m
+              [33mfill[31m=[32m"none"[31m
+              [33mheight[31m=[32m"20"[31m
+              [33mstroke[31m=[32m"currentColor"[31m
+              [33mstroke-linecap[31m=[32m"round"[31m
+              [33mstroke-linejoin[31m=[32m"round"[31m
+              [33mstroke-width[31m=[32m"2"[31m
+              [33mviewBox[31m=[32m"0 0 24 24"[31m
+              [33mwidth[31m=[32m"20"[31m
+              [33mxmlns[31m=[32m"http://www.w3.org/2000/svg"[31m
+            [36m>[31m
+              [36m<path[31m
+                [33md[31m=[32m"M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"[31m
+              [36m/>[31m
+            [36m</svg>[31m
+          [36m</button>[31m
+          [36m<a[31m
+            [33mclass[31m=[32m"btn btn-secondary btn-sm"[31m
+            [33mhref[31m=[32m"/login"[31m
+          [36m>[31m
+            [0mLog in[0m
+          [36m</a>[31m
+          [36m<a[31m
+            [33mclass[31m=[32m"btn btn-primary btn-sm"[31m
+            [33mhref[31m=[32m"/register"[31m
+          [36m>[31m
+            [0mSign up[0m
+          [36m</a>[31m
+        [36m</div>[31m
+      [36m</header>[31m
+      [36m<main[31m
+        [33mclass[31m=[32m"public-main"[31m
+        [33mid[31m=[32m"main"[31m
+      [36m>[31m
+        [36m<section[31m
+          [33mclass[31m=[32m"card auth-card stack"[31m
+        [36m>[31m
+          [36m<h1[31m
+            [33mclass[31m=[32m"page-title"[31m
+          [36m>[31m
+            [0mLog in[0m
+          [36m</h1>[31m
+          [36m<p[31m
+            [33mclass[31m=[32m"muted"[31m
+          [36m>[31m
+            [0mWelcome back. Log in to continue learning.[0m
+          [36m</p>[31m
+          [36m<form[31m
+            [33mclass[31m=[32m"form"[31m
+            [33mnovalidate[31m=[32m""[31m
+          [36m>[31m
+            [36m<div[31m
+              [33mclass[31m=[32m"field"[31m
+            [36m>[31m
+              [36m<label[31m
+                [33mfor[31m=[32m"email"[31m
+              [36m>[31m
+                [0mEmail[0m
+              [36m</label>[31m
+              [36m<input[31m
+                [33mautocomplete[31m=[32m"email"[31m
+                [33mclass[31m=[32m"input"[31m
+                [33mid[31m=[32m"email"[31m
+                [33mtype[31m=[32m"email"[31m
+                [33mvalue[31m=[32m""[31m
+              [36m/>[31m
+            [36m</div>[31m
+            [36m<div[31m
+              [33mclass[31m=[32m"field"[31m
+            [36m>[31m
+              [36m<label[31m
+                [33mfor[31m=[32m"password"[31m
+              [36m>[31m
+                [0mPassword[0m
+              [36m</label>[31m
+              [36m<input[31m
+                [33mautocomplete[31m=[32m"current-password"[31m
+                [33mclass[31m=[32m"input"[31m
+                [33mid[31m=[32m"password"[31m
+                [33mtype[31m=[32m"password"[31m
+                [33mvalue[31m=[32m""[31m
+              [36m/>[31m
+            [36m</div>[31m
+            [36m<div[31m
+              [33mclass[31m=[32m"button-row"[31m
+            [36m>[31m
+              [36m<button[31m
+                [33mclass[31m=[32m"btn btn-primary btn-block"[31m
+                [33mtype[31m=[32m"submit"[31m
+              [36m>[31m
+                [0mLog in[0m
+              [36m</button>[31m
+            [36m</div>[31m
+          [36m</form>[31m
+          [36m<div[31m
+            [33mclass[31m=[32m"auth-links small"[31m
+          [36m>[31m
+            [36m<a[31m
+              [33mhref[31m=[32m"/forgot-password"[31m
+            [36m>[31m
+              [0mForgot your password?[0m
+            [36m</a>[31m
+            [36m<span>[31m
+              [0mNew here? [0m
+              [36m<a[31m
+                [33mhref[31m=[32m"/register"[31m
+              [36m>[31m
+                [0mCreate an account[0m
+              [36m</a>[31m
+            [36m</span>[31m
+          [36m</div>[31m
+        [36m</section>[31m
+      [36m</main>[31m
+      [36m<footer[31m
+        [33mclass[31m=[32m"footer"[31m
+      [36m>[31m
+        [36m<span>[31m
+          [0m┬⌐ [0m
+          [0m2026[0m
+          [0m [0m
+          [0mRedcap[0m
+        [36m</span>[31m
+        [36m<span>[31m
+          [0mLearn, practise, improve[0m
+        [36m</span>[31m
+      [36m</footer>[31m
+    [36m</div>[31m
+    [36m<div[31m
+      [33maria-live[31m=[32m"polite"[31m
+      [33mclass[31m=[32m"toast-region"[31m
+      [33mrole[31m=[32m"status"[31m
+    [36m/>[31m
+  [36m</div>[31m
+[36m</body>[31m[39m
+[31m   [31m├ù[31m Practice quiz flow[2m > [22mdoes not crash on an unknown language in the address[33m 4019[2mms[22m[31m[39m
+[31m     ΓåÆ Unable to find an element with the text: /no questions match/i. This could be because the text is broken up by multiple elements. In this case, you can provide a function for your text matcher to make your matcher more flexible.
+
+Ignored nodes: comments, script, style
+[36m<body>[31m
+  [36m<div>[31m
+    [36m<div[31m
+      [33mclass[31m=[32m"app"[31m
+    [36m>[31m
+      [36m<a[31m
+        [33mclass[31m=[32m"skip-link"[31m
+        [33mhref[31m=[32m"#main"[31m
+      [36m>[31m
+        [0mSkip to content[0m
+      [36m</a>[31m
+      [36m<header[31m
+        [33mclass[31m=[32m"header"[31m
+      [36m>[31m
+        [36m<a[31m
+          [33mclass[31m=[32m"brand"[31m
+          [33mhref[31m=[32m"/"[31m
+        [36m>[31m
+          [36m<span[31m
+            [33mclass[31m=[32m"logo"[31m
+          [36m>[31m
+            [36m<svg[31m
+              [33mclass[31m=[32m"lucide lucide-code-xml"[31m
+              [33mfill[31m=[32m"none"[31m
+              [33mheight[31m=[32m"24"[31m
+              [33mstroke[31m=[32m"currentColor"[31m
+              [33mstroke-linecap[31m=[32m"round"[31m
+              [33mstroke-linejoin[31m=[32m"round"[31m
+              [33mstroke-width[31m=[32m"2"[31m
+              [33mviewBox[31m=[32m"0 0 24 24"[31m
+              [33mwidth[31m=[32m"24"[31m
+              [33mxmlns[31m=[32m"http://www.w3.org/2000/svg"[31m
+            [36m>[31m
+              [36m<path[31m
+                [33md[31m=[32m"m18 16 4-4-4-4"[31m
+              [36m/>[31m
+              [36m<path[31m
+                [33md[31m=[32m"m6 8-4 4 4 4"[31m
+              [36m/>[31m
+              [36m<path[31m
+                [33md[31m=[32m"m14.5 4-5 16"[31m
+              [36m/>[31m
+            [36m</svg>[31m
+          [36m</span>[31m
+          [36m<span>[31m
+            [36m<span[31m
+              [33mclass[31m=[32m"brand-name"[31m
+            [36m>[31m
+              [0mRedcap[0m
+            [36m</span>[31m
+            [36m<span[31m
+              [33mclass[31m=[32m"brand-tagline"[31m
+            [36m>[31m
+              [0mLearn, practise, improve[0m
+            [36m</span>[31m
+          [36m</span>[31m
+        [36m</a>[31m
+        [36m<div[31m
+          [33mclass[31m=[32m"header-actions"[31m
+        [36m>[31m
+          [36m<button[31m
+            [33maria-label[31m=[32m"Switch to dark mode"[31m
+            [33mclass[31m=[32m"icon-btn"[31m
+          [36m>[31m
+            [36m<svg[31m
+              [33mclass[31m=[32m"lucide lucide-moon"[31m
+              [33mfill[31m=[32m"none"[31m
+              [33mheight[31m=[32m"20"[31m
+              [33mstroke[31m=[32m"currentColor"[31m
+              [33mstroke-linecap[31m=[32m"round"[31m
+              [33mstroke-linejoin[31m=[32m"round"[31m
+              [33mstroke-width[31m=[32m"2"[31m
+              [33mviewBox[31m=[32m"0 0 24 24"[31m
+              [33mwidth[31m=[32m"20"[31m
+              [33mxmlns[31m=[32m"http://www.w3.org/2000/svg"[31m
+            [36m>[31m
+              [36m<path[31m
+                [33md[31m=[32m"M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"[31m
+              [36m/>[31m
+            [36m</svg>[31m
+          [36m</button>[31m
+          [36m<a[31m
+            [33mclass[31m=[32m"btn btn-secondary btn-sm"[31m
+            [33mhref[31m=[32m"/login"[31m
+          [36m>[31m
+            [0mLog in[0m
+          [36m</a>[31m
+          [36m<a[31m
+            [33mclass[31m=[32m"btn btn-primary btn-sm"[31m
+            [33mhref[31m=[32m"/register"[31m
+          [36m>[31m
+            [0mSign up[0m
+          [36m</a>[31m
+        [36m</div>[31m
+      [36m</header>[31m
+      [36m<main[31m
+        [33mclass[31m=[32m"public-main"[31m
+        [33mid[31m=[32m"main"[31m
+      [36m>[31m
+        [36m<section[31m
+          [33mclass[31m=[32m"card auth-card stack"[31m
+        [36m>[31m
+          [36m<h1[31m
+            [33mclass[31m=[32m"page-title"[31m
+          [36m>[31m
+            [0mLog in[0m
+          [36m</h1>[31m
+          [36m<p[31m
+            [33mclass[31m=[32m"muted"[31m
+          [36m>[31m
+            [0mWelcome back. Log in to continue learning.[0m
+          [36m</p>[31m
+          [36m<form[31m
+            [33mclass[31m=[32m"form"[31m
+            [33mnovalidate[31m=[32m""[31m
+          [36m>[31m
+            [36m<div[31m
+              [33mclass[31m=[32m"field"[31m
+            [36m>[31m
+              [36m<label[31m
+                [33mfor[31m=[32m"email"[31m
+              [36m>[31m
+                [0mEmail[0m
+              [36m</label>[31m
+              [36m<input[31m
+                [33mautocomplete[31m=[32m"email"[31m
+                [33mclass[31m=[32m"input"[31m
+                [33mid[31m=[32m"email"[31m
+                [33mtype[31m=[32m"email"[31m
+                [33mvalue[31m=[32m""[31m
+              [36m/>[31m
+            [36m</div>[31m
+            [36m<div[31m
+              [33mclass[31m=[32m"field"[31m
+            [36m>[31m
+              [36m<label[31m
+                [33mfor[31m=[32m"password"[31m
+              [36m>[31m
+                [0mPassword[0m
+              [36m</label>[31m
+              [36m<input[31m
+                [33mautocomplete[31m=[32m"current-password"[31m
+                [33mclass[31m=[32m"input"[31m
+                [33mid[31m=[32m"password"[31m
+                [33mtype[31m=[32m"password"[31m
+                [33mvalue[31m=[32m""[31m
+              [36m/>[31m
+            [36m</div>[31m
+            [36m<div[31m
+              [33mclass[31m=[32m"button-row"[31m
+            [36m>[31m
+              [36m<button[31m
+                [33mclass[31m=[32m"btn btn-primary btn-block"[31m
+                [33mtype[31m=[32m"submit"[31m
+              [36m>[31m
+                [0mLog in[0m
+              [36m</button>[31m
+            [36m</div>[31m
+          [36m</form>[31m
+          [36m<div[31m
+            [33mclass[31m=[32m"auth-links small"[31m
+          [36m>[31m
+            [36m<a[31m
+              [33mhref[31m=[32m"/forgot-password"[31m
+            [36m>[31m
+              [0mForgot your password?[0m
+            [36m</a>[31m
+            [36m<span>[31m
+              [0mNew here? [0m
+              [36m<a[31m
+                [33mhref[31m=[32m"/register"[31m
+              [36m>[31m
+                [0mCreate an account[0m
+              [36m</a>[31m
+            [36m</span>[31m
+          [36m</div>[31m
+        [36m</section>[31m
+      [36m</main>[31m
+      [36m<footer[31m
+        [33mclass[31m=[32m"footer"[31m
+      [36m>[31m
+        [36m<span>[31m
+          [0m┬⌐ [0m
+          [0m2026[0m
+          [0m [0m
+          [0mRedcap[0m
+        [36m</span>[31m
+        [36m<span>[31m
+          [0mLearn, practise, improve[0m
+        [36m</span>[31m
+      [36m</footer>[31m
+    [36m</div>[31m
+    [36m<div[31m
+      [33maria-live[31m=[32m"polite"[31m
+      [33mclass[31m=[32m"toast-region"[31m
+      [33mrole[31m=[32m"status"[31m
+    [36m/>[31m
+  [36m</div>[31m
+[36m</body>[31m
+
+Ignored nodes: comments, script, style
+[36m<body>[31m
+  [36m<div>[31m
+    [36m<div[31m
+      [33mclass[31m=[32m"app"[31m
+    [36m>[31m
+      [36m<a[31m
+        [33mclass[31m=[32m"skip-link"[31m
+        [33mhref[31m=[32m"#main"[31m
+      [36m>[31m
+        [0mSkip to content[0m
+      [36m</a>[31m
+      [36m<header[31m
+        [33mclass[31m=[32m"header"[31m
+      [36m>[31m
+        [36m<a[31m
+          [33mclass[31m=[32m"brand"[31m
+          [33mhref[31m=[32m"/"[31m
+        [36m>[31m
+          [36m<span[31m
+            [33mclass[31m=[32m"logo"[31m
+          [36m>[31m
+            [36m<svg[31m
+              [33mclass[31m=[32m"lucide lucide-code-xml"[31m
+              [33mfill[31m=[32m"none"[31m
+              [33mheight[31m=[32m"24"[31m
+              [33mstroke[31m=[32m"currentColor"[31m
+              [33mstroke-linecap[31m=[32m"round"[31m
+              [33mstroke-linejoin[31m=[32m"round"[31m
+              [33mstroke-width[31m=[32m"2"[31m
+              [33mviewBox[31m=[32m"0 0 24 24"[31m
+              [33mwidth[31m=[32m"24"[31m
+              [33mxmlns[31m=[32m"http://www.w3.org/2000/svg"[31m
+            [36m>[31m
+              [36m<path[31m
+                [33md[31m=[32m"m18 16 4-4-4-4"[31m
+              [36m/>[31m
+              [36m<path[31m
+                [33md[31m=[32m"m6 8-4 4 4 4"[31m
+              [36m/>[31m
+              [36m<path[31m
+                [33md[31m=[32m"m14.5 4-5 16"[31m
+              [36m/>[31m
+            [36m</svg>[31m
+          [36m</span>[31m
+          [36m<span>[31m
+            [36m<span[31m
+              [33mclass[31m=[32m"brand-name"[31m
+            [36m>[31m
+              [0mRedcap[0m
+            [36m</span>[31m
+            [36m<span[31m
+              [33mclass[31m=[32m"brand-tagline"[31m
+            [36m>[31m
+              [0mLearn, practise, improve[0m
+            [36m</span>[31m
+          [36m</span>[31m
+        [36m</a>[31m
+        [36m<div[31m
+          [33mclass[31m=[32m"header-actions"[31m
+        [36m>[31m
+          [36m<button[31m
+            [33maria-label[31m=[32m"Switch to dark mode"[31m
+            [33mclass[31m=[32m"icon-btn"[31m
+          [36m>[31m
+            [36m<svg[31m
+              [33mclass[31m=[32m"lucide lucide-moon"[31m
+              [33mfill[31m=[32m"none"[31m
+              [33mheight[31m=[32m"20"[31m
+              [33mstroke[31m=[32m"currentColor"[31m
+              [33mstroke-linecap[31m=[32m"round"[31m
+              [33mstroke-linejoin[31m=[32m"round"[31m
+              [33mstroke-width[31m=[32m"2"[31m
+              [33mviewBox[31m=[32m"0 0 24 24"[31m
+              [33mwidth[31m=[32m"20"[31m
+              [33mxmlns[31m=[32m"http://www.w3.org/2000/svg"[31m
+            [36m>[31m
+              [36m<path[31m
+                [33md[31m=[32m"M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"[31m
+              [36m/>[31m
+            [36m</svg>[31m
+          [36m</button>[31m
+          [36m<a[31m
+            [33mclass[31m=[32m"btn btn-secondary btn-sm"[31m
+            [33mhref[31m=[32m"/login"[31m
+          [36m>[31m
+            [0mLog in[0m
+          [36m</a>[31m
+          [36m<a[31m
+            [33mclass[31m=[32m"btn btn-primary btn-sm"[31m
+            [33mhref[31m=[32m"/register"[31m
+          [36m>[31m
+            [0mSign up[0m
+          [36m</a>[31m
+        [36m</div>[31m
+      [36m</header>[31m
+      [36m<main[31m
+        [33mclass[31m=[32m"public-main"[31m
+        [33mid[31m=[32m"main"[31m
+      [36m>[31m
+        [36m<section[31m
+          [33mclass[31m=[32m"card auth-card stack"[31m
+        [36m>[31m
+          [36m<h1[31m
+            [33mclass[31m=[32m"page-title"[31m
+          [36m>[31m
+            [0mLog in[0m
+          [36m</h1>[31m
+          [36m<p[31m
+            [33mclass[31m=[32m"muted"[31m
+          [36m>[31m
+            [0mWelcome back. Log in to continue learning.[0m
+          [36m</p>[31m
+          [36m<form[31m
+            [33mclass[31m=[32m"form"[31m
+            [33mnovalidate[31m=[32m""[31m
+          [36m>[31m
+            [36m<div[31m
+              [33mclass[31m=[32m"field"[31m
+            [36m>[31m
+              [36m<label[31m
+                [33mfor[31m=[32m"email"[31m
+              [36m>[31m
+                [0mEmail[0m
+              [36m</label>[31m
+              [36m<input[31m
+                [33mautocomplete[31m=[32m"email"[31m
+                [33mclass[31m=[32m"input"[31m
+                [33mid[31m=[32m"email"[31m
+                [33mtype[31m=[32m"email"[31m
+                [33mvalue[31m=[32m""[31m
+              [36m/>[31m
+            [36m</div>[31m
+            [36m<div[31m
+              [33mclass[31m=[32m"field"[31m
+            [36m>[31m
+              [36m<label[31m
+                [33mfor[31m=[32m"password"[31m
+              [36m>[31m
+                [0mPassword[0m
+              [36m</label>[31m
+              [36m<input[31m
+                [33mautocomplete[31m=[32m"current-password"[31m
+                [33mclass[31m=[32m"input"[31m
+                [33mid[31m=[32m"password"[31m
+                [33mtype[31m=[32m"password"[31m
+                [33mvalue[31m=[32m""[31m
+              [36m/>[31m
+            [36m</div>[31m
+            [36m<div[31m
+              [33mclass[31m=[32m"button-row"[31m
+            [36m>[31m
+              [36m<button[31m
+                [33mclass[31m=[32m"btn btn-primary btn-block"[31m
+                [33mtype[31m=[32m"submit"[31m
+              [36m>[31m
+                [0mLog in[0m
+              [36m</button>[31m
+            [36m</div>[31m
+          [36m</form>[31m
+          [36m<div[31m
+            [33mclass[31m=[32m"auth-links small"[31m
+          [36m>[31m
+            [36m<a[31m
+              [33mhref[31m=[32m"/forgot-password"[31m
+            [36m>[31m
+              [0mForgot your password?[0m
+            [36m</a>[31m
+            [36m<span>[31m
+              [0mNew here? [0m
+              [36m<a[31m
+                [33mhref[31m=[32m"/register"[31m
+              [36m>[31m
+                [0mCreate an account[0m
+              [36m</a>[31m
+            [36m</span>[31m
+          [36m</div>[31m
+        [36m</section>[31m
+      [36m</main>[31m
+      [36m<footer[31m
+        [33mclass[31m=[32m"footer"[31m
+      [36m>[31m
+        [36m<span>[31m
+          [0m┬⌐ [0m
+          [0m2026[0m
+          [0m [0m
+          [0mRedcap[0m
+        [36m</span>[31m
+        [36m<span>[31m
+          [0mLearn, practise, improve[0m
+        [36m</span>[31m
+      [36m</footer>[31m
+    [36m</div>[31m
+    [36m<div[31m
+      [33maria-live[31m=[32m"polite"[31m
+      [33mclass[31m=[32m"toast-region"[31m
+      [33mrole[31m=[32m"status"[31m
+    [36m/>[31m
+  [36m</div>[31m
+[36m</body>[31m[39m
+[31m   [31m├ù[31m Practice quiz flow[2m > [22mshows and hides the hint[33m 4016[2mms[22m[31m[39m
+[31m     ΓåÆ Unable to find role="button" and name "Show hint"
+
+Ignored nodes: comments, script, style
+[36m<body>[31m
+  [36m<div>[31m
+    [36m<div[31m
+      [33mclass[31m=[32m"app"[31m
+    [36m>[31m
+      [36m<a[31m
+        [33mclass[31m=[32m"skip-link"[31m
+        [33mhref[31m=[32m"#main"[31m
+      [36m>[31m
+        [0mSkip to content[0m
+      [36m</a>[31m
+      [36m<header[31m
+        [33mclass[31m=[32m"header"[31m
+      [36m>[31m
+        [36m<a[31m
+          [33mclass[31m=[32m"brand"[31m
+          [33mhref[31m=[32m"/"[31m
+        [36m>[31m
+          [36m<span[31m
+            [33mclass[31m=[32m"logo"[31m
+          [36m>[31m
+            [36m<svg[31m
+              [33mclass[31m=[32m"lucide lucide-code-xml"[31m
+              [33mfill[31m=[32m"none"[31m
+              [33mheight[31m=[32m"24"[31m
+              [33mstroke[31m=[32m"currentColor"[31m
+              [33mstroke-linecap[31m=[32m"round"[31m
+              [33mstroke-linejoin[31m=[32m"round"[31m
+              [33mstroke-width[31m=[32m"2"[31m
+              [33mviewBox[31m=[32m"0 0 24 24"[31m
+              [33mwidth[31m=[32m"24"[31m
+              [33mxmlns[31m=[32m"http://www.w3.org/2000/svg"[31m
+            [36m>[31m
+              [36m<path[31m
+                [33md[31m=[32m"m18 16 4-4-4-4"[31m
+              [36m/>[31m
+              [36m<path[31m
+                [33md[31m=[32m"m6 8-4 4 4 4"[31m
+              [36m/>[31m
+              [36m<path[31m
+                [33md[31m=[32m"m14.5 4-5 16"[31m
+              [36m/>[31m
+            [36m</svg>[31m
+          [36m</span>[31m
+          [36m<span>[31m
+            [36m<span[31m
+              [33mclass[31m=[32m"brand-name"[31m
+            [36m>[31m
+              [0mRedcap[0m
+            [36m</span>[31m
+            [36m<span[31m
+              [33mclass[31m=[32m"brand-tagline"[31m
+            [36m>[31m
+              [0mLearn, practise, improve[0m
+            [36m</span>[31m
+          [36m</span>[31m
+        [36m</a>[31m
+        [36m<div[31m
+          [33mclass[31m=[32m"header-actions"[31m
+        [36m>[31m
+          [36m<button[31m
+            [33maria-label[31m=[32m"Switch to dark mode"[31m
+            [33mclass[31m=[32m"icon-btn"[31m
+          [36m>[31m
+            [36m<svg[31m
+              [33mclass[31m=[32m"lucide lucide-moon"[31m
+              [33mfill[31m=[32m"none"[31m
+              [33mheight[31m=[32m"20"[31m
+              [33mstroke[31m=[32m"currentColor"[31m
+              [33mstroke-linecap[31m=[32m"round"[31m
+              [33mstroke-linejoin[31m=[32m"round"[31m
+              [33mstroke-width[31m=[32m"2"[31m
+              [33mviewBox[31m=[32m"0 0 24 24"[31m
+              [33mwidth[31m=[32m"20"[31m
+              [33mxmlns[31m=[32m"http://www.w3.org/2000/svg"[31m
+            [36m>[31m
+              [36m<path[31m
+                [33md[31m=[32m"M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"[31m
+              [36m/>[31m
+            [36m</svg>[31m
+          [36m</button>[31m
+          [36m<a[31m
+            [33mclass[31m=[32m"btn btn-secondary btn-sm"[31m
+            [33mhref[31m=[32m"/login"[31m
+          [36m>[31m
+            [0mLog in[0m
+          [36m</a>[31m
+          [36m<a[31m
+            [33mclass[31m=[32m"btn btn-primary btn-sm"[31m
+            [33mhref[31m=[32m"/register"[31m
+          [36m>[31m
+            [0mSign up[0m
+          [36m</a>[31m
+        [36m</div>[31m
+      [36m</header>[31m
+      [36m<main[31m
+        [33mclass[31m=[32m"public-main"[31m
+        [33mid[31m=[32m"main"[31m
+      [36m>[31m
+        [36m<section[31m
+          [33mclass[31m=[32m"card auth-card stack"[31m
+        [36m>[31m
+          [36m<h1[31m
+            [33mclass[31m=[32m"page-title"[31m
+          [36m>[31m
+            [0mLog in[0m
+          [36m</h1>[31m
+          [36m<p[31m
+            [33mclass[31m=[32m"muted"[31m
+          [36m>[31m
+            [0mWelcome back. Log in to continue learning.[0m
+          [36m</p>[31m
+          [36m<form[31m
+            [33mclass[31m=[32m"form"[31m
+            [33mnovalidate[31m=[32m""[31m
+          [36m>[31m
+            [36m<div[31m
+              [33mclass[31m=[32m"field"[31m
+            [36m>[31m
+              [36m<label[31m
+                [33mfor[31m=[32m"email"[31m
+              [36m>[31m
+                [0mEmail[0m
+              [36m</label>[31m
+              [36m<input[31m
+                [33mautocomplete[31m=[32m"email"[31m
+                [33mclass[31m=[32m"input"[31m
+                [33mid[31m=[32m"email"[31m
+                [33mtype[31m=[32m"email"[31m
+                [33mvalue[31m=[32m""[31m
+              [36m/>[31m
+            [36m</div>[31m
+            [36m<div[31m
+              [33mclass[31m=[32m"field"[31m
+            [36m>[31m
+              [36m<label[31m
+                [33mfor[31m=[32m"password"[31m
+              [36m>[31m
+                [0mPassword[0m
+              [36m</label>[31m
+              [36m<input[31m
+                [33mautocomplete[31m=[32m"current-password"[31m
+                [33mclass[31m=[32m"input"[31m
+                [33mid[31m=[32m"password"[31m
+                [33mtype[31m=[32m"password"[31m
+                [33mvalue[31m=[32m""[31m
+              [36m/>[31m
+            [36m</div>[31m
+            [36m<div[31m
+              [33mclass[31m=[32m"button-row"[31m
+            [36m>[31m
+              [36m<button[31m
+                [33mclass[31m=[32m"btn btn-primary btn-block"[31m
+                [33mtype[31m=[32m"submit"[31m
+              [36m>[31m
+                [0mLog in[0m
+              [36m</button>[31m
+            [36m</div>[31m
+          [36m</form>[31m
+          [36m<div[31m
+            [33mclass[31m=[32m"auth-links small"[31m
+          [36m>[31m
+            [36m<a[31m
+              [33mhref[31m=[32m"/forgot-password"[31m
+            [36m>[31m
+              [0mForgot your password?[0m
+            [36m</a>[31m
+            [36m<span>[31m
+              [0mNew here? [0m
+              [36m<a[31m
+                [33mhref[31m=[32m"/register"[31m
+              [36m>[31m
+                [0mCreate an account[0m
+              [36m</a>[31m
+            [36m</span>[31m
+          [36m</div>[31m
+        [36m</section>[31m
+      [36m</main>[31m
+      [36m<footer[31m
+        [33mclass[31m=[32m"footer"[31m
+      [36m>[31m
+        [36m<span>[31m
+          [0m┬⌐ [0m
+          [0m2026[0m
+          [0m [0m
+          [0mRedcap[0m
+        [36m</span>[31m
+        [36m<span>[31m
+          [0mLearn, practise, improve[0m
+        [36m</span>[31m
+      [36m</footer>[31m
+    [36m</div>[31m
+    [36m<div[31m
+      [33maria-live[31m=[32m"polite"[31m
+      [33mclass[31m=[32m"toast-region"[31m
+      [33mrole[31m=[32m"status"[31m
+    [36m/>[31m
+  [36m</div>[31m
+[36m</body>[31m
+
+Ignored nodes: comments, script, style
+[36m<body>[31m
+  [36m<div>[31m
+    [36m<div[31m
+      [33mclass[31m=[32m"app"[31m
+    [36m>[31m
+      [36m<a[31m
+        [33mclass[31m=[32m"skip-link"[31m
+        [33mhref[31m=[32m"#main"[31m
+      [36m>[31m
+        [0mSkip to content[0m
+      [36m</a>[31m
+      [36m<header[31m
+        [33mclass[31m=[32m"header"[31m
+      [36m>[31m
+        [36m<a[31m
+          [33mclass[31m=[32m"brand"[31m
+          [33mhref[31m=[32m"/"[31m
+        [36m>[31m
+          [36m<span[31m
+            [33mclass[31m=[32m"logo"[31m
+          [36m>[31m
+            [36m<svg[31m
+              [33mclass[31m=[32m"lucide lucide-code-xml"[31m
+              [33mfill[31m=[32m"none"[31m
+              [33mheight[31m=[32m"24"[31m
+              [33mstroke[31m=[32m"currentColor"[31m
+              [33mstroke-linecap[31m=[32m"round"[31m
+              [33mstroke-linejoin[31m=[32m"round"[31m
+              [33mstroke-width[31m=[32m"2"[31m
+              [33mviewBox[31m=[32m"0 0 24 24"[31m
+              [33mwidth[31m=[32m"24"[31m
+              [33mxmlns[31m=[32m"http://www.w3.org/2000/svg"[31m
+            [36m>[31m
+              [36m<path[31m
+                [33md[31m=[32m"m18 16 4-4-4-4"[31m
+              [36m/>[31m
+              [36m<path[31m
+                [33md[31m=[32m"m6 8-4 4 4 4"[31m
+              [36m/>[31m
+              [36m<path[31m
+                [33md[31m=[32m"m14.5 4-5 16"[31m
+              [36m/>[31m
+            [36m</svg>[31m
+          [36m</span>[31m
+          [36m<span>[31m
+            [36m<span[31m
+              [33mclass[31m=[32m"brand-name"[31m
+            [36m>[31m
+              [0mRedcap[0m
+            [36m</span>[31m
+            [36m<span[31m
+              [33mclass[31m=[32m"brand-tagline"[31m
+            [36m>[31m
+              [0mLearn, practise, improve[0m
+            [36m</span>[31m
+          [36m</span>[31m
+        [36m</a>[31m
+        [36m<div[31m
+          [33mclass[31m=[32m"header-actions"[31m
+        [36m>[31m
+          [36m<button[31m
+            [33maria-label[31m=[32m"Switch to dark mode"[31m
+            [33mclass[31m=[32m"icon-btn"[31m
+          [36m>[31m
+            [36m<svg[31m
+              [33mclass[31m=[32m"lucide lucide-moon"[31m
+              [33mfill[31m=[32m"none"[31m
+              [33mheight[31m=[32m"20"[31m
+              [33mstroke[31m=[32m"currentColor"[31m
+              [33mstroke-linecap[31m=[32m"round"[31m
+              [33mstroke-linejoin[31m=[32m"round"[31m
+              [33mstroke-width[31m=[32m"2"[31m
+              [33mviewBox[31m=[32m"0 0 24 24"[31m
+              [33mwidth[31m=[32m"20"[31m
+              [33mxmlns[31m=[32m"http://www.w3.org/2000/svg"[31m
+            [36m>[31m
+              [36m<path[31m
+                [33md[31m=[32m"M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"[31m
+              [36m/>[31m
+            [36m</svg>[31m
+          [36m</button>[31m
+          [36m<a[31m
+            [33mclass[31m=[32m"btn btn-secondary btn-sm"[31m
+            [33mhref[31m=[32m"/login"[31m
+          [36m>[31m
+            [0mLog in[0m
+          [36m</a>[31m
+          [36m<a[31m
+            [33mclass[31m=[32m"btn btn-primary btn-sm"[31m
+            [33mhref[31m=[32m"/register"[31m
+          [36m>[31m
+            [0mSign up[0m
+          [36m</a>[31m
+        [36m</div>[31m
+      [36m</header>[31m
+      [36m<main[31m
+        [33mclass[31m=[32m"public-main"[31m
+        [33mid[31m=[32m"main"[31m
+      [36m>[31m
+        [36m<section[31m
+          [33mclass[31m=[32m"card auth-card stack"[31m
+        [36m>[31m
+          [36m<h1[31m
+            [33mclass[31m=[32m"page-title"[31m
+          [36m>[31m
+            [0mLog in[0m
+          [36m</h1>[31m
+          [36m<p[31m
+            [33mclass[31m=[32m"muted"[31m
+          [36m>[31m
+            [0mWelcome back. Log in to continue learning.[0m
+          [36m</p>[31m
+          [36m<form[31m
+            [33mclass[31m=[32m"form"[31m
+            [33mnovalidate[31m=[32m""[31m
+          [36m>[31m
+            [36m<div[31m
+              [33mclass[31m=[32m"field"[31m
+            [36m>[31m
+              [36m<label[31m
+                [33mfor[31m=[32m"email"[31m
+              [36m>[31m
+                [0mEmail[0m
+              [36m</label>[31m
+              [36m<input[31m
+                [33mautocomplete[31m=[32m"email"[31m
+                [33mclass[31m=[32m"input"[31m
+                [33mid[31m=[32m"email"[31m
+                [33mtype[31m=[32m"email"[31m
+                [33mvalue[31m=[32m""[31m
+              [36m/>[31m
+            [36m</div>[31m
+            [36m<div[31m
+              [33mclass[31m=[32m"field"[31m
+            [36m>[31m
+              [36m<label[31m
+                [33mfor[31m=[32m"password"[31m
+              [36m>[31m
+                [0mPassword[0m
+              [36m</label>[31m
+              [36m<input[31m
+                [33mautocomplete[31m=[32m"current-password"[31m
+                [33mclass[31m=[32m"input"[31m
+                [33mid[31m=[32m"password"[31m
+                [33mtype[31m=[32m"password"[31m
+                [33mvalue[31m=[32m""[31m
+              [36m/>[31m
+            [36m</div>[31m
+            [36m<div[31m
+              [33mclass[31m=[32m"button-row"[31m
+            [36m>[31m
+              [36m<button[31m
+                [33mclass[31m=[32m"btn btn-primary btn-block"[31m
+                [33mtype[31m=[32m"submit"[31m
+              [36m>[31m
+                [0mLog in[0m
+              [36m</button>[31m
+            [36m</div>[31m
+          [36m</form>[31m
+          [36m<div[31m
+            [33mclass[31m=[32m"auth-links small"[31m
+          [36m>[31m
+            [36m<a[31m
+              [33mhref[31m=[32m"/forgot-password"[31m
+            [36m>[31m
+              [0mForgot your password?[0m
+            [36m</a>[31m
+            [36m<span>[31m
+              [0mNew here? [0m
+              [36m<a[31m
+                [33mhref[31m=[32m"/register"[31m
+              [36m>[31m
+                [0mCreate an account[0m
+              [36m</a>[31m
+            [36m</span>[31m
+          [36m</div>[31m
+        [36m</section>[31m
+      [36m</main>[31m
+      [36m<footer[31m
+        [33mclass[31m=[32m"footer"[31m
+      [36m>[31m
+        [36m<span>[31m
+          [0m┬⌐ [0m
+          [0m2026[0m
+          [0m [0m
+          [0mRedcap[0m
+        [36m</span>[31m
+        [36m<span>[31m
+          [0mLearn, practise, improve[0m
+        [36m</span>[31m
+      [36m</footer>[31m
+    [36m</div>[31m
+    [36m<div[31m
+      [33maria-live[31m=[32m"polite"[31m
+      [33mclass[31m=[32m"toast-region"[31m
+      [33mrole[31m=[32m"status"[31m
+    [36m/>[31m
+  [36m</div>[31m
+[36m</body>[31m[39m
+
+[31mΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»[1m[7m Failed Tests 6 
+[27m[22mΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»[39m
+
+[31m[1m[7m FAIL [27m[22m[39m src/App.test.tsx[2m > [22mregister and log 
+in[2m > [22mcreates an account and opens the dashboard
+[31m[1mTestingLibraryElementError[22m[39m: Unable to find role="heading" and 
+name `/welcome back, asha/i`
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"app"[39m
+    [36m>[39m
+      [36m<a[39m
+        [33mclass[39m=[32m"skip-link"[39m
+        [33mhref[39m=[32m"#main"[39m
+      [36m>[39m
+        [0mSkip to content[0m
+      [36m</a>[39m
+      [36m<header[39m
+        [33mclass[39m=[32m"header"[39m
+      [36m>[39m
+        [36m<a[39m
+          [33mclass[39m=[32m"brand"[39m
+          [33mhref[39m=[32m"/dashboard"[39m
+        [36m>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"logo"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-code-xml"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"24"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"24"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"m18 16 4-4-4-4"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"m6 8-4 4 4 4"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"m14.5 4-5 16"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+          [36m</span>[39m
+          [36m<span>[39m
+            [36m<span[39m
+              [33mclass[39m=[32m"brand-name"[39m
+            [36m>[39m
+              [0mRedcap[0m
+            [36m</span>[39m
+            [36m<span[39m
+              [33mclass[39m=[32m"brand-tagline"[39m
+            [36m>[39m
+              [0mLearn, practise, improve[0m
+            [36m</span>[39m
+          [36m</span>[39m
+        [36m</a>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"header-actions"[39m
+        [36m>[39m
+          [36m<button[39m
+            [33maria-label[39m=[32m"Switch to dark mode"[39m
+            [33mclass[39m=[32m"icon-btn"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-moon"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"20"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"20"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+          [36m</button>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"popover-wrap"[39m
+          [36m>[39m
+            [36m<button[39m
+              [33maria-expanded[39m=[32m"false"[39m
+              [33maria-label[39m=[32m"Notifications, 2 new"[39m
+              [33mclass[39m=[32m"icon-btn"[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33mclass[39m=[32m"lucide lucide-bell"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"20"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"2"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"20"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"M10.268 21a2 2 0 0 0 3.464 0"[39m
+                [36m/>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 
+.74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 
+7.326"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+              [36m<span[39m
+                [33maria-hidden[39m=[32m"true"[39m
+                [33mclass[39m=[32m"dot"[39m
+              [36m/>[39m
+            [36m</button>[39m
+          [36m</div>[39m
+          [36m<a[39m
+            [33maria-label[39m=[32m"Profile"[39m
+            [33mclass[39m=[32m"avatar"[39m
+            [33mhref[39m=[32m"/profile"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-user"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"20"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"20"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"[39m
+              [36m/>[39m
+              [36m<circle[39m
+                [33mcx[39m=[32m"12"[39m
+                [33mcy[39m=[32m"7"[39m
+                [33mr[39m=[32m"4"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+          [36m</a>[39m
+          [36m<button[39m
+            [33maria-label[39m=[32m"Sign out"[39m
+            [33mclass[39m=[32m"icon-btn"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-log-out"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"20"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"20"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"[39m
+              [36m/>[39m
+              [36m<polyline[39m
+                [33mpoints[39m=[32m"16 17 21 12 16 7"[39m
+              [36m/>[39m
+              [36m<line[39m
+                [33mx1[39m=[32m"21"[39m
+                [33mx2[39m=[32m"9"[39m
+                [33my1[39m=[32m"12"[39m
+                [33my2[39m=[32m"12"[39m
+    ...
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"app"[39m
+    [36m>[39m
+      [36m<a[39m
+        [33mclass[39m=[32m"skip-link"[39m
+        [33mhref[39m=[32m"#main"[39m
+      [36m>[39m
+        [0mSkip to content[0m
+      [36m</a>[39m
+      [36m<header[39m
+        [33mclass[39m=[32m"header"[39m
+      [36m>[39m
+        [36m<a[39m
+          [33mclass[39m=[32m"brand"[39m
+          [33mhref[39m=[32m"/dashboard"[39m
+        [36m>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"logo"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-code-xml"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"24"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"24"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"m18 16 4-4-4-4"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"m6 8-4 4 4 4"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"m14.5 4-5 16"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+          [36m</span>[39m
+          [36m<span>[39m
+            [36m<span[39m
+              [33mclass[39m=[32m"brand-name"[39m
+            [36m>[39m
+              [0mRedcap[0m
+            [36m</span>[39m
+            [36m<span[39m
+              [33mclass[39m=[32m"brand-tagline"[39m
+            [36m>[39m
+              [0mLearn, practise, improve[0m
+            [36m</span>[39m
+          [36m</span>[39m
+        [36m</a>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"header-actions"[39m
+        [36m>[39m
+          [36m<button[39m
+            [33maria-label[39m=[32m"Switch to dark mode"[39m
+            [33mclass[39m=[32m"icon-btn"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-moon"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"20"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"20"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+          [36m</button>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"popover-wrap"[39m
+          [36m>[39m
+            [36m<button[39m
+              [33maria-expanded[39m=[32m"false"[39m
+              [33maria-label[39m=[32m"Notifications, 2 new"[39m
+              [33mclass[39m=[32m"icon-btn"[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33mclass[39m=[32m"lucide lucide-bell"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"20"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"2"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"20"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"M10.268 21a2 2 0 0 0 3.464 0"[39m
+                [36m/>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 
+.74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 
+7.326"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+              [36m<span[39m
+                [33maria-hidden[39m=[32m"true"[39m
+                [33mclass[39m=[32m"dot"[39m
+              [36m/>[39m
+            [36m</button>[39m
+          [36m</div>[39m
+          [36m<a[39m
+            [33maria-label[39m=[32m"Profile"[39m
+            [33mclass[39m=[32m"avatar"[39m
+            [33mhref[39m=[32m"/profile"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-user"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"20"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"20"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"[39m
+              [36m/>[39m
+              [36m<circle[39m
+                [33mcx[39m=[32m"12"[39m
+                [33mcy[39m=[32m"7"[39m
+                [33mr[39m=[32m"4"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+          [36m</a>[39m
+          [36m<button[39m
+            [33maria-label[39m=[32m"Sign out"[39m
+            [33mclass[39m=[32m"icon-btn"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-log-out"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"20"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"20"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"[39m
+              [36m/>[39m
+              [36m<polyline[39m
+                [33mpoints[39m=[32m"16 17 21 12 16 7"[39m
+              [36m/>[39m
+              [36m<line[39m
+                [33mx1[39m=[32m"21"[39m
+                [33mx2[39m=[32m"9"[39m
+                [33my1[39m=[32m"12"[39m
+                [33my2[39m=[32m"12"[39m
+    ...
+[90m [2mΓ¥»[22m waitForWrapper 
+node_modules/@testing-library/dom/dist/wait-for.js:[2m163:27[22m[39m
+[90m [2mΓ¥»[22m 
+node_modules/@testing-library/dom/dist/query-helpers.js:[2m86:33[22m[39m
+[36m [2mΓ¥»[22m src/App.test.tsx:[2m50:25[22m[39m
+    [90m 48| [39m    [35mawait[39m userEvent[33m.[39m[34mtype[39m(screen
+[33m.[39m[34mgetByLabelText[39m([32m"Confirm password"[39m)[33m,[39m 
+[32m"s[39mΓÇª
+    [90m 49| [39m    [35mawait[39m userEvent[33m.[39m[34mclick[39m(screen
+[33m.[39m[34mgetByRole[39m([32m"button"[39m[33m,[39m { name[33m:[39m 
+[32m"Create a[39mΓÇª
+    [90m 50| [39m    [34mexpect[39m([35mawait[39m 
+screen[33m.[39m[34mfindByRole[39m([32m"heading"[39m[33m,[39m { 
+level[33m:[39m [34m1[39m[33m,[39m name[33m:[39m [36m/welco[39mΓÇª
+    [90m   | [39m                        [31m^[39m
+    [90m 51| [39m  })[33m;[39m
+    [90m 52| [39m
+
+[31m[2mΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»
+[1/6]ΓÄ»[22m[39m
+
+[31m[1m[7m FAIL [27m[22m[39m src/Practice.test.tsx[2m > [22mPractice 
+quiz flow[2m > [22mmarks a correct answer as solved
+[31m[1mTestingLibraryElementError[22m[39m: Unable to find role="radio" and 
+name "def"
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"app"[39m
+    [36m>[39m
+      [36m<a[39m
+        [33mclass[39m=[32m"skip-link"[39m
+        [33mhref[39m=[32m"#main"[39m
+      [36m>[39m
+        [0mSkip to content[0m
+      [36m</a>[39m
+      [36m<header[39m
+        [33mclass[39m=[32m"header"[39m
+      [36m>[39m
+        [36m<a[39m
+          [33mclass[39m=[32m"brand"[39m
+          [33mhref[39m=[32m"/"[39m
+        [36m>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"logo"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-code-xml"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"24"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"24"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"m18 16 4-4-4-4"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"m6 8-4 4 4 4"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"m14.5 4-5 16"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+          [36m</span>[39m
+          [36m<span>[39m
+            [36m<span[39m
+              [33mclass[39m=[32m"brand-name"[39m
+            [36m>[39m
+              [0mRedcap[0m
+            [36m</span>[39m
+            [36m<span[39m
+              [33mclass[39m=[32m"brand-tagline"[39m
+            [36m>[39m
+              [0mLearn, practise, improve[0m
+            [36m</span>[39m
+          [36m</span>[39m
+        [36m</a>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"header-actions"[39m
+        [36m>[39m
+          [36m<button[39m
+            [33maria-label[39m=[32m"Switch to dark mode"[39m
+            [33mclass[39m=[32m"icon-btn"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-moon"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"20"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"20"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+          [36m</button>[39m
+          [36m<a[39m
+            [33mclass[39m=[32m"btn btn-secondary btn-sm"[39m
+            [33mhref[39m=[32m"/login"[39m
+          [36m>[39m
+            [0mLog in[0m
+          [36m</a>[39m
+          [36m<a[39m
+            [33mclass[39m=[32m"btn btn-primary btn-sm"[39m
+            [33mhref[39m=[32m"/register"[39m
+          [36m>[39m
+            [0mSign up[0m
+          [36m</a>[39m
+        [36m</div>[39m
+      [36m</header>[39m
+      [36m<main[39m
+        [33mclass[39m=[32m"public-main"[39m
+        [33mid[39m=[32m"main"[39m
+      [36m>[39m
+        [36m<section[39m
+          [33mclass[39m=[32m"card auth-card stack"[39m
+        [36m>[39m
+          [36m<h1[39m
+            [33mclass[39m=[32m"page-title"[39m
+          [36m>[39m
+            [0mLog in[0m
+          [36m</h1>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"muted"[39m
+          [36m>[39m
+            [0mWelcome back. Log in to continue learning.[0m
+          [36m</p>[39m
+          [36m<form[39m
+            [33mclass[39m=[32m"form"[39m
+            [33mnovalidate[39m=[32m""[39m
+          [36m>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"field"[39m
+            [36m>[39m
+              [36m<label[39m
+                [33mfor[39m=[32m"email"[39m
+              [36m>[39m
+                [0mEmail[0m
+              [36m</label>[39m
+              [36m<input[39m
+                [33mautocomplete[39m=[32m"email"[39m
+                [33mclass[39m=[32m"input"[39m
+                [33mid[39m=[32m"email"[39m
+                [33mtype[39m=[32m"email"[39m
+                [33mvalue[39m=[32m""[39m
+              [36m/>[39m
+            [36m</div>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"field"[39m
+            [36m>[39m
+              [36m<label[39m
+                [33mfor[39m=[32m"password"[39m
+              [36m>[39m
+                [0mPassword[0m
+              [36m</label>[39m
+              [36m<input[39m
+                [33mautocomplete[39m=[32m"current-password"[39m
+                [33mclass[39m=[32m"input"[39m
+                [33mid[39m=[32m"password"[39m
+                [33mtype[39m=[32m"password"[39m
+                [33mvalue[39m=[32m""[39m
+              [36m/>[39m
+            [36m</div>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"button-row"[39m
+            [36m>[39m
+              [36m<button[39m
+                [33mclass[39m=[32m"btn btn-primary btn-block"[39m
+                [33mtype[39m=[32m"submit"[39m
+              [36m>[39m
+                [0mLog in[0m
+              [36m</button>[39m
+            [36m</div>[39m
+          [36m</form>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"auth-links small"[39m
+          [36m>[39m
+            [36m<a[39m
+              [33mhref[39m=[32m"/forgot-password"[39m
+            [36m>[39m
+              [0mForgot your password?[0m
+            [36m</a>[39m
+            [36m<span>[39m
+              [0mNew here? [0m
+              [36m<a[39m
+                [33mhref[39m=[32m"/register"[39m
+              [36m>[39m
+                [0mCreate an account[0m
+              [36m</a>[39m
+            [36m</span>[39m
+          [36m</div>[39m
+        [36m</section>[39m
+      [36m</main>[39m
+      [36m<footer[39m
+        [33mclass[39m=[32m"footer"[39m
+      [36m>[39m
+        [36m<span>[39m
+          [0m┬⌐ [0m
+          [0m2026[0m
+          [0m [0m
+          [0mRedcap[0m
+        [36m</span>[39m
+        [36m<span>[39m
+          [0mLearn, practise, improve[0m
+        [36m</span>[39m
+      [36m</footer>[39m
+    [36m</div>[39m
+    [36m<div[39m
+      [33maria-live[39m=[32m"polite"[39m
+      [33mclass[39m=[32m"toast-region"[39m
+      [33mrole[39m=[32m"status"[39m
+    [36m/>[39m
+  [36m</div>[39m
+[36m</body>[39m
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"app"[39m
+    [36m>[39m
+      [36m<a[39m
+        [33mclass[39m=[32m"skip-link"[39m
+        [33mhref[39m=[32m"#main"[39m
+      [36m>[39m
+        [0mSkip to content[0m
+      [36m</a>[39m
+      [36m<header[39m
+        [33mclass[39m=[32m"header"[39m
+      [36m>[39m
+        [36m<a[39m
+          [33mclass[39m=[32m"brand"[39m
+          [33mhref[39m=[32m"/"[39m
+        [36m>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"logo"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-code-xml"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"24"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"24"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"m18 16 4-4-4-4"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"m6 8-4 4 4 4"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"m14.5 4-5 16"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+          [36m</span>[39m
+          [36m<span>[39m
+            [36m<span[39m
+              [33mclass[39m=[32m"brand-name"[39m
+            [36m>[39m
+              [0mRedcap[0m
+            [36m</span>[39m
+            [36m<span[39m
+              [33mclass[39m=[32m"brand-tagline"[39m
+            [36m>[39m
+              [0mLearn, practise, improve[0m
+            [36m</span>[39m
+          [36m</span>[39m
+        [36m</a>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"header-actions"[39m
+        [36m>[39m
+          [36m<button[39m
+            [33maria-label[39m=[32m"Switch to dark mode"[39m
+            [33mclass[39m=[32m"icon-btn"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-moon"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"20"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"20"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+          [36m</button>[39m
+          [36m<a[39m
+            [33mclass[39m=[32m"btn btn-secondary btn-sm"[39m
+            [33mhref[39m=[32m"/login"[39m
+          [36m>[39m
+            [0mLog in[0m
+          [36m</a>[39m
+          [36m<a[39m
+            [33mclass[39m=[32m"btn btn-primary btn-sm"[39m
+            [33mhref[39m=[32m"/register"[39m
+          [36m>[39m
+            [0mSign up[0m
+          [36m</a>[39m
+        [36m</div>[39m
+      [36m</header>[39m
+      [36m<main[39m
+        [33mclass[39m=[32m"public-main"[39m
+        [33mid[39m=[32m"main"[39m
+      [36m>[39m
+        [36m<section[39m
+          [33mclass[39m=[32m"card auth-card stack"[39m
+        [36m>[39m
+          [36m<h1[39m
+            [33mclass[39m=[32m"page-title"[39m
+          [36m>[39m
+            [0mLog in[0m
+          [36m</h1>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"muted"[39m
+          [36m>[39m
+            [0mWelcome back. Log in to continue learning.[0m
+          [36m</p>[39m
+          [36m<form[39m
+            [33mclass[39m=[32m"form"[39m
+            [33mnovalidate[39m=[32m""[39m
+          [36m>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"field"[39m
+            [36m>[39m
+              [36m<label[39m
+                [33mfor[39m=[32m"email"[39m
+              [36m>[39m
+                [0mEmail[0m
+              [36m</label>[39m
+              [36m<input[39m
+                [33mautocomplete[39m=[32m"email"[39m
+                [33mclass[39m=[32m"input"[39m
+                [33mid[39m=[32m"email"[39m
+                [33mtype[39m=[32m"email"[39m
+                [33mvalue[39m=[32m""[39m
+              [36m/>[39m
+            [36m</div>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"field"[39m
+            [36m>[39m
+              [36m<label[39m
+                [33mfor[39m=[32m"password"[39m
+              [36m>[39m
+                [0mPassword[0m
+              [36m</label>[39m
+              [36m<input[39m
+                [33mautocomplete[39m=[32m"current-password"[39m
+                [33mclass[39m=[32m"input"[39m
+                [33mid[39m=[32m"password"[39m
+                [33mtype[39m=[32m"password"[39m
+                [33mvalue[39m=[32m""[39m
+              [36m/>[39m
+            [36m</div>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"button-row"[39m
+            [36m>[39m
+              [36m<button[39m
+                [33mclass[39m=[32m"btn btn-primary btn-block"[39m
+                [33mtype[39m=[32m"submit"[39m
+              [36m>[39m
+                [0mLog in[0m
+              [36m</button>[39m
+            [36m</div>[39m
+          [36m</form>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"auth-links small"[39m
+          [36m>[39m
+            [36m<a[39m
+              [33mhref[39m=[32m"/forgot-password"[39m
+            [36m>[39m
+              [0mForgot your password?[0m
+            [36m</a>[39m
+            [36m<span>[39m
+              [0mNew here? [0m
+              [36m<a[39m
+                [33mhref[39m=[32m"/register"[39m
+              [36m>[39m
+                [0mCreate an account[0m
+              [36m</a>[39m
+            [36m</span>[39m
+          [36m</div>[39m
+        [36m</section>[39m
+      [36m</main>[39m
+      [36m<footer[39m
+        [33mclass[39m=[32m"footer"[39m
+      [36m>[39m
+        [36m<span>[39m
+          [0m┬⌐ [0m
+          [0m2026[0m
+          [0m [0m
+          [0mRedcap[0m
+        [36m</span>[39m
+        [36m<span>[39m
+          [0mLearn, practise, improve[0m
+        [36m</span>[39m
+      [36m</footer>[39m
+    [36m</div>[39m
+    [36m<div[39m
+      [33maria-live[39m=[32m"polite"[39m
+      [33mclass[39m=[32m"toast-region"[39m
+      [33mrole[39m=[32m"status"[39m
+    [36m/>[39m
+  [36m</div>[39m
+[36m</body>[39m
+[90m [2mΓ¥»[22m waitForWrapper 
+node_modules/@testing-library/dom/dist/wait-for.js:[2m163:27[22m[39m
+[90m [2mΓ¥»[22m 
+node_modules/@testing-library/dom/dist/query-helpers.js:[2m86:33[22m[39m
+[36m [2mΓ¥»[22m src/Practice.test.tsx:[2m23:40[22m[39m
+    [90m 21| [39m  [34mit[39m([32m"marks a correct answer as 
+solved"[39m[33m,[39m [35masync[39m () [33m=>[39m {
+    [90m 22| [39m    
+[34mopenPractice[39m([32m"?question=qz1"[39m)[33m;[39m
+    [90m 23| [39m    [35mawait[39m 
+userEvent[33m.[39m[34mclick[39m([35mawait[39m 
+screen[33m.[39m[34mfindByRole[39m([32m"radio"[39m[33m,[39m { 
+name[33m:[39m [32m"de[39mΓÇª
+    [90m   | [39m                                       [31m^[39m
+    [90m 24| [39m    [35mawait[39m userEvent[33m.[39m[34mclick[39m(screen
+[33m.[39m[34mgetByRole[39m([32m"button"[39m[33m,[39m { name[33m:[39m 
+[32m"Check an[39mΓÇª
+    [90m 25| [39m    [34mexpect[39m([35mawait[39m 
+screen[33m.[39m[34mfindByRole[39m([32m"heading"[39m[33m,[39m { 
+name[33m:[39m [32m"Solved"[39m }[33m,[39m waitΓÇª
+
+[31m[2mΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»
+[2/6]ΓÄ»[22m[39m
+
+[31m[1m[7m FAIL [27m[22m[39m src/Practice.test.tsx[2m > [22mPractice 
+quiz flow[2m > [22msays not quite for a wrong answer
+[31m[1mTestingLibraryElementError[22m[39m: Unable to find role="radio" and 
+name "func"
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"app"[39m
+    [36m>[39m
+      [36m<a[39m
+        [33mclass[39m=[32m"skip-link"[39m
+        [33mhref[39m=[32m"#main"[39m
+      [36m>[39m
+        [0mSkip to content[0m
+      [36m</a>[39m
+      [36m<header[39m
+        [33mclass[39m=[32m"header"[39m
+      [36m>[39m
+        [36m<a[39m
+          [33mclass[39m=[32m"brand"[39m
+          [33mhref[39m=[32m"/"[39m
+        [36m>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"logo"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-code-xml"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"24"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"24"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"m18 16 4-4-4-4"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"m6 8-4 4 4 4"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"m14.5 4-5 16"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+          [36m</span>[39m
+          [36m<span>[39m
+            [36m<span[39m
+              [33mclass[39m=[32m"brand-name"[39m
+            [36m>[39m
+              [0mRedcap[0m
+            [36m</span>[39m
+            [36m<span[39m
+              [33mclass[39m=[32m"brand-tagline"[39m
+            [36m>[39m
+              [0mLearn, practise, improve[0m
+            [36m</span>[39m
+          [36m</span>[39m
+        [36m</a>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"header-actions"[39m
+        [36m>[39m
+          [36m<button[39m
+            [33maria-label[39m=[32m"Switch to dark mode"[39m
+            [33mclass[39m=[32m"icon-btn"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-moon"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"20"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"20"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+          [36m</button>[39m
+          [36m<a[39m
+            [33mclass[39m=[32m"btn btn-secondary btn-sm"[39m
+            [33mhref[39m=[32m"/login"[39m
+          [36m>[39m
+            [0mLog in[0m
+          [36m</a>[39m
+          [36m<a[39m
+            [33mclass[39m=[32m"btn btn-primary btn-sm"[39m
+            [33mhref[39m=[32m"/register"[39m
+          [36m>[39m
+            [0mSign up[0m
+          [36m</a>[39m
+        [36m</div>[39m
+      [36m</header>[39m
+      [36m<main[39m
+        [33mclass[39m=[32m"public-main"[39m
+        [33mid[39m=[32m"main"[39m
+      [36m>[39m
+        [36m<section[39m
+          [33mclass[39m=[32m"card auth-card stack"[39m
+        [36m>[39m
+          [36m<h1[39m
+            [33mclass[39m=[32m"page-title"[39m
+          [36m>[39m
+            [0mLog in[0m
+          [36m</h1>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"muted"[39m
+          [36m>[39m
+            [0mWelcome back. Log in to continue learning.[0m
+          [36m</p>[39m
+          [36m<form[39m
+            [33mclass[39m=[32m"form"[39m
+            [33mnovalidate[39m=[32m""[39m
+          [36m>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"field"[39m
+            [36m>[39m
+              [36m<label[39m
+                [33mfor[39m=[32m"email"[39m
+              [36m>[39m
+                [0mEmail[0m
+              [36m</label>[39m
+              [36m<input[39m
+                [33mautocomplete[39m=[32m"email"[39m
+                [33mclass[39m=[32m"input"[39m
+                [33mid[39m=[32m"email"[39m
+                [33mtype[39m=[32m"email"[39m
+                [33mvalue[39m=[32m""[39m
+              [36m/>[39m
+            [36m</div>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"field"[39m
+            [36m>[39m
+              [36m<label[39m
+                [33mfor[39m=[32m"password"[39m
+              [36m>[39m
+                [0mPassword[0m
+              [36m</label>[39m
+              [36m<input[39m
+                [33mautocomplete[39m=[32m"current-password"[39m
+                [33mclass[39m=[32m"input"[39m
+                [33mid[39m=[32m"password"[39m
+                [33mtype[39m=[32m"password"[39m
+                [33mvalue[39m=[32m""[39m
+              [36m/>[39m
+            [36m</div>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"button-row"[39m
+            [36m>[39m
+              [36m<button[39m
+                [33mclass[39m=[32m"btn btn-primary btn-block"[39m
+                [33mtype[39m=[32m"submit"[39m
+              [36m>[39m
+                [0mLog in[0m
+              [36m</button>[39m
+            [36m</div>[39m
+          [36m</form>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"auth-links small"[39m
+          [36m>[39m
+            [36m<a[39m
+              [33mhref[39m=[32m"/forgot-password"[39m
+            [36m>[39m
+              [0mForgot your password?[0m
+            [36m</a>[39m
+            [36m<span>[39m
+              [0mNew here? [0m
+              [36m<a[39m
+                [33mhref[39m=[32m"/register"[39m
+              [36m>[39m
+                [0mCreate an account[0m
+              [36m</a>[39m
+            [36m</span>[39m
+          [36m</div>[39m
+        [36m</section>[39m
+      [36m</main>[39m
+      [36m<footer[39m
+        [33mclass[39m=[32m"footer"[39m
+      [36m>[39m
+        [36m<span>[39m
+          [0m┬⌐ [0m
+          [0m2026[0m
+          [0m [0m
+          [0mRedcap[0m
+        [36m</span>[39m
+        [36m<span>[39m
+          [0mLearn, practise, improve[0m
+        [36m</span>[39m
+      [36m</footer>[39m
+    [36m</div>[39m
+    [36m<div[39m
+      [33maria-live[39m=[32m"polite"[39m
+      [33mclass[39m=[32m"toast-region"[39m
+      [33mrole[39m=[32m"status"[39m
+    [36m/>[39m
+  [36m</div>[39m
+[36m</body>[39m
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"app"[39m
+    [36m>[39m
+      [36m<a[39m
+        [33mclass[39m=[32m"skip-link"[39m
+        [33mhref[39m=[32m"#main"[39m
+      [36m>[39m
+        [0mSkip to content[0m
+      [36m</a>[39m
+      [36m<header[39m
+        [33mclass[39m=[32m"header"[39m
+      [36m>[39m
+        [36m<a[39m
+          [33mclass[39m=[32m"brand"[39m
+          [33mhref[39m=[32m"/"[39m
+        [36m>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"logo"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-code-xml"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"24"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"24"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"m18 16 4-4-4-4"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"m6 8-4 4 4 4"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"m14.5 4-5 16"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+          [36m</span>[39m
+          [36m<span>[39m
+            [36m<span[39m
+              [33mclass[39m=[32m"brand-name"[39m
+            [36m>[39m
+              [0mRedcap[0m
+            [36m</span>[39m
+            [36m<span[39m
+              [33mclass[39m=[32m"brand-tagline"[39m
+            [36m>[39m
+              [0mLearn, practise, improve[0m
+            [36m</span>[39m
+          [36m</span>[39m
+        [36m</a>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"header-actions"[39m
+        [36m>[39m
+          [36m<button[39m
+            [33maria-label[39m=[32m"Switch to dark mode"[39m
+            [33mclass[39m=[32m"icon-btn"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-moon"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"20"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"20"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+          [36m</button>[39m
+          [36m<a[39m
+            [33mclass[39m=[32m"btn btn-secondary btn-sm"[39m
+            [33mhref[39m=[32m"/login"[39m
+          [36m>[39m
+            [0mLog in[0m
+          [36m</a>[39m
+          [36m<a[39m
+            [33mclass[39m=[32m"btn btn-primary btn-sm"[39m
+            [33mhref[39m=[32m"/register"[39m
+          [36m>[39m
+            [0mSign up[0m
+          [36m</a>[39m
+        [36m</div>[39m
+      [36m</header>[39m
+      [36m<main[39m
+        [33mclass[39m=[32m"public-main"[39m
+        [33mid[39m=[32m"main"[39m
+      [36m>[39m
+        [36m<section[39m
+          [33mclass[39m=[32m"card auth-card stack"[39m
+        [36m>[39m
+          [36m<h1[39m
+            [33mclass[39m=[32m"page-title"[39m
+          [36m>[39m
+            [0mLog in[0m
+          [36m</h1>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"muted"[39m
+          [36m>[39m
+            [0mWelcome back. Log in to continue learning.[0m
+          [36m</p>[39m
+          [36m<form[39m
+            [33mclass[39m=[32m"form"[39m
+            [33mnovalidate[39m=[32m""[39m
+          [36m>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"field"[39m
+            [36m>[39m
+              [36m<label[39m
+                [33mfor[39m=[32m"email"[39m
+              [36m>[39m
+                [0mEmail[0m
+              [36m</label>[39m
+              [36m<input[39m
+                [33mautocomplete[39m=[32m"email"[39m
+                [33mclass[39m=[32m"input"[39m
+                [33mid[39m=[32m"email"[39m
+                [33mtype[39m=[32m"email"[39m
+                [33mvalue[39m=[32m""[39m
+              [36m/>[39m
+            [36m</div>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"field"[39m
+            [36m>[39m
+              [36m<label[39m
+                [33mfor[39m=[32m"password"[39m
+              [36m>[39m
+                [0mPassword[0m
+              [36m</label>[39m
+              [36m<input[39m
+                [33mautocomplete[39m=[32m"current-password"[39m
+                [33mclass[39m=[32m"input"[39m
+                [33mid[39m=[32m"password"[39m
+                [33mtype[39m=[32m"password"[39m
+                [33mvalue[39m=[32m""[39m
+              [36m/>[39m
+            [36m</div>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"button-row"[39m
+            [36m>[39m
+              [36m<button[39m
+                [33mclass[39m=[32m"btn btn-primary btn-block"[39m
+                [33mtype[39m=[32m"submit"[39m
+              [36m>[39m
+                [0mLog in[0m
+              [36m</button>[39m
+            [36m</div>[39m
+          [36m</form>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"auth-links small"[39m
+          [36m>[39m
+            [36m<a[39m
+              [33mhref[39m=[32m"/forgot-password"[39m
+            [36m>[39m
+              [0mForgot your password?[0m
+            [36m</a>[39m
+            [36m<span>[39m
+              [0mNew here? [0m
+              [36m<a[39m
+                [33mhref[39m=[32m"/register"[39m
+              [36m>[39m
+                [0mCreate an account[0m
+              [36m</a>[39m
+            [36m</span>[39m
+          [36m</div>[39m
+        [36m</section>[39m
+      [36m</main>[39m
+      [36m<footer[39m
+        [33mclass[39m=[32m"footer"[39m
+      [36m>[39m
+        [36m<span>[39m
+          [0m┬⌐ [0m
+          [0m2026[0m
+          [0m [0m
+          [0mRedcap[0m
+        [36m</span>[39m
+        [36m<span>[39m
+          [0mLearn, practise, improve[0m
+        [36m</span>[39m
+      [36m</footer>[39m
+    [36m</div>[39m
+    [36m<div[39m
+      [33maria-live[39m=[32m"polite"[39m
+      [33mclass[39m=[32m"toast-region"[39m
+      [33mrole[39m=[32m"status"[39m
+    [36m/>[39m
+  [36m</div>[39m
+[36m</body>[39m
+[90m [2mΓ¥»[22m waitForWrapper 
+node_modules/@testing-library/dom/dist/wait-for.js:[2m163:27[22m[39m
+[90m [2mΓ¥»[22m 
+node_modules/@testing-library/dom/dist/query-helpers.js:[2m86:33[22m[39m
+[36m [2mΓ¥»[22m src/Practice.test.tsx:[2m30:40[22m[39m
+    [90m 28| [39m  [34mit[39m([32m"says not quite for a wrong 
+answer"[39m[33m,[39m [35masync[39m () [33m=>[39m {
+    [90m 29| [39m    
+[34mopenPractice[39m([32m"?question=qz1"[39m)[33m;[39m
+    [90m 30| [39m    [35mawait[39m 
+userEvent[33m.[39m[34mclick[39m([35mawait[39m 
+screen[33m.[39m[34mfindByRole[39m([32m"radio"[39m[33m,[39m { 
+name[33m:[39m [32m"fu[39mΓÇª
+    [90m   | [39m                                       [31m^[39m
+    [90m 31| [39m    [35mawait[39m userEvent[33m.[39m[34mclick[39m(screen
+[33m.[39m[34mgetByRole[39m([32m"button"[39m[33m,[39m { name[33m:[39m 
+[32m"Check an[39mΓÇª
+    [90m 32| [39m    [34mexpect[39m([35mawait[39m 
+screen[33m.[39m[34mfindByRole[39m([32m"heading"[39m[33m,[39m { 
+name[33m:[39m [32m"Not quite yet"[39m ΓÇª
+
+[31m[2mΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»
+[3/6]ΓÄ»[22m[39m
+
+[31m[1m[7m FAIL [27m[22m[39m src/Practice.test.tsx[2m > [22mPractice 
+quiz flow[2m > [22masks for an answer before checking
+[31m[1mTestingLibraryElementError[22m[39m: Unable to find role="button" and 
+name "Check answer"
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"app"[39m
+    [36m>[39m
+      [36m<a[39m
+        [33mclass[39m=[32m"skip-link"[39m
+        [33mhref[39m=[32m"#main"[39m
+      [36m>[39m
+        [0mSkip to content[0m
+      [36m</a>[39m
+      [36m<header[39m
+        [33mclass[39m=[32m"header"[39m
+      [36m>[39m
+        [36m<a[39m
+          [33mclass[39m=[32m"brand"[39m
+          [33mhref[39m=[32m"/"[39m
+        [36m>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"logo"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-code-xml"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"24"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"24"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"m18 16 4-4-4-4"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"m6 8-4 4 4 4"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"m14.5 4-5 16"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+          [36m</span>[39m
+          [36m<span>[39m
+            [36m<span[39m
+              [33mclass[39m=[32m"brand-name"[39m
+            [36m>[39m
+              [0mRedcap[0m
+            [36m</span>[39m
+            [36m<span[39m
+              [33mclass[39m=[32m"brand-tagline"[39m
+            [36m>[39m
+              [0mLearn, practise, improve[0m
+            [36m</span>[39m
+          [36m</span>[39m
+        [36m</a>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"header-actions"[39m
+        [36m>[39m
+          [36m<button[39m
+            [33maria-label[39m=[32m"Switch to dark mode"[39m
+            [33mclass[39m=[32m"icon-btn"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-moon"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"20"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"20"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+          [36m</button>[39m
+          [36m<a[39m
+            [33mclass[39m=[32m"btn btn-secondary btn-sm"[39m
+            [33mhref[39m=[32m"/login"[39m
+          [36m>[39m
+            [0mLog in[0m
+          [36m</a>[39m
+          [36m<a[39m
+            [33mclass[39m=[32m"btn btn-primary btn-sm"[39m
+            [33mhref[39m=[32m"/register"[39m
+          [36m>[39m
+            [0mSign up[0m
+          [36m</a>[39m
+        [36m</div>[39m
+      [36m</header>[39m
+      [36m<main[39m
+        [33mclass[39m=[32m"public-main"[39m
+        [33mid[39m=[32m"main"[39m
+      [36m>[39m
+        [36m<section[39m
+          [33mclass[39m=[32m"card auth-card stack"[39m
+        [36m>[39m
+          [36m<h1[39m
+            [33mclass[39m=[32m"page-title"[39m
+          [36m>[39m
+            [0mLog in[0m
+          [36m</h1>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"muted"[39m
+          [36m>[39m
+            [0mWelcome back. Log in to continue learning.[0m
+          [36m</p>[39m
+          [36m<form[39m
+            [33mclass[39m=[32m"form"[39m
+            [33mnovalidate[39m=[32m""[39m
+          [36m>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"field"[39m
+            [36m>[39m
+              [36m<label[39m
+                [33mfor[39m=[32m"email"[39m
+              [36m>[39m
+                [0mEmail[0m
+              [36m</label>[39m
+              [36m<input[39m
+                [33mautocomplete[39m=[32m"email"[39m
+                [33mclass[39m=[32m"input"[39m
+                [33mid[39m=[32m"email"[39m
+                [33mtype[39m=[32m"email"[39m
+                [33mvalue[39m=[32m""[39m
+              [36m/>[39m
+            [36m</div>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"field"[39m
+            [36m>[39m
+              [36m<label[39m
+                [33mfor[39m=[32m"password"[39m
+              [36m>[39m
+                [0mPassword[0m
+              [36m</label>[39m
+              [36m<input[39m
+                [33mautocomplete[39m=[32m"current-password"[39m
+                [33mclass[39m=[32m"input"[39m
+                [33mid[39m=[32m"password"[39m
+                [33mtype[39m=[32m"password"[39m
+                [33mvalue[39m=[32m""[39m
+              [36m/>[39m
+            [36m</div>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"button-row"[39m
+            [36m>[39m
+              [36m<button[39m
+                [33mclass[39m=[32m"btn btn-primary btn-block"[39m
+                [33mtype[39m=[32m"submit"[39m
+              [36m>[39m
+                [0mLog in[0m
+              [36m</button>[39m
+            [36m</div>[39m
+          [36m</form>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"auth-links small"[39m
+          [36m>[39m
+            [36m<a[39m
+              [33mhref[39m=[32m"/forgot-password"[39m
+            [36m>[39m
+              [0mForgot your password?[0m
+            [36m</a>[39m
+            [36m<span>[39m
+              [0mNew here? [0m
+              [36m<a[39m
+                [33mhref[39m=[32m"/register"[39m
+              [36m>[39m
+                [0mCreate an account[0m
+              [36m</a>[39m
+            [36m</span>[39m
+          [36m</div>[39m
+        [36m</section>[39m
+      [36m</main>[39m
+      [36m<footer[39m
+        [33mclass[39m=[32m"footer"[39m
+      [36m>[39m
+        [36m<span>[39m
+          [0m┬⌐ [0m
+          [0m2026[0m
+          [0m [0m
+          [0mRedcap[0m
+        [36m</span>[39m
+        [36m<span>[39m
+          [0mLearn, practise, improve[0m
+        [36m</span>[39m
+      [36m</footer>[39m
+    [36m</div>[39m
+    [36m<div[39m
+      [33maria-live[39m=[32m"polite"[39m
+      [33mclass[39m=[32m"toast-region"[39m
+      [33mrole[39m=[32m"status"[39m
+    [36m/>[39m
+  [36m</div>[39m
+[36m</body>[39m
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"app"[39m
+    [36m>[39m
+      [36m<a[39m
+        [33mclass[39m=[32m"skip-link"[39m
+        [33mhref[39m=[32m"#main"[39m
+      [36m>[39m
+        [0mSkip to content[0m
+      [36m</a>[39m
+      [36m<header[39m
+        [33mclass[39m=[32m"header"[39m
+      [36m>[39m
+        [36m<a[39m
+          [33mclass[39m=[32m"brand"[39m
+          [33mhref[39m=[32m"/"[39m
+        [36m>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"logo"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-code-xml"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"24"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"24"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"m18 16 4-4-4-4"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"m6 8-4 4 4 4"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"m14.5 4-5 16"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+          [36m</span>[39m
+          [36m<span>[39m
+            [36m<span[39m
+              [33mclass[39m=[32m"brand-name"[39m
+            [36m>[39m
+              [0mRedcap[0m
+            [36m</span>[39m
+            [36m<span[39m
+              [33mclass[39m=[32m"brand-tagline"[39m
+            [36m>[39m
+              [0mLearn, practise, improve[0m
+            [36m</span>[39m
+          [36m</span>[39m
+        [36m</a>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"header-actions"[39m
+        [36m>[39m
+          [36m<button[39m
+            [33maria-label[39m=[32m"Switch to dark mode"[39m
+            [33mclass[39m=[32m"icon-btn"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-moon"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"20"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"20"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+          [36m</button>[39m
+          [36m<a[39m
+            [33mclass[39m=[32m"btn btn-secondary btn-sm"[39m
+            [33mhref[39m=[32m"/login"[39m
+          [36m>[39m
+            [0mLog in[0m
+          [36m</a>[39m
+          [36m<a[39m
+            [33mclass[39m=[32m"btn btn-primary btn-sm"[39m
+            [33mhref[39m=[32m"/register"[39m
+          [36m>[39m
+            [0mSign up[0m
+          [36m</a>[39m
+        [36m</div>[39m
+      [36m</header>[39m
+      [36m<main[39m
+        [33mclass[39m=[32m"public-main"[39m
+        [33mid[39m=[32m"main"[39m
+      [36m>[39m
+        [36m<section[39m
+          [33mclass[39m=[32m"card auth-card stack"[39m
+        [36m>[39m
+          [36m<h1[39m
+            [33mclass[39m=[32m"page-title"[39m
+          [36m>[39m
+            [0mLog in[0m
+          [36m</h1>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"muted"[39m
+          [36m>[39m
+            [0mWelcome back. Log in to continue learning.[0m
+          [36m</p>[39m
+          [36m<form[39m
+            [33mclass[39m=[32m"form"[39m
+            [33mnovalidate[39m=[32m""[39m
+          [36m>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"field"[39m
+            [36m>[39m
+              [36m<label[39m
+                [33mfor[39m=[32m"email"[39m
+              [36m>[39m
+                [0mEmail[0m
+              [36m</label>[39m
+              [36m<input[39m
+                [33mautocomplete[39m=[32m"email"[39m
+                [33mclass[39m=[32m"input"[39m
+                [33mid[39m=[32m"email"[39m
+                [33mtype[39m=[32m"email"[39m
+                [33mvalue[39m=[32m""[39m
+              [36m/>[39m
+            [36m</div>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"field"[39m
+            [36m>[39m
+              [36m<label[39m
+                [33mfor[39m=[32m"password"[39m
+              [36m>[39m
+                [0mPassword[0m
+              [36m</label>[39m
+              [36m<input[39m
+                [33mautocomplete[39m=[32m"current-password"[39m
+                [33mclass[39m=[32m"input"[39m
+                [33mid[39m=[32m"password"[39m
+                [33mtype[39m=[32m"password"[39m
+                [33mvalue[39m=[32m""[39m
+              [36m/>[39m
+            [36m</div>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"button-row"[39m
+            [36m>[39m
+              [36m<button[39m
+                [33mclass[39m=[32m"btn btn-primary btn-block"[39m
+                [33mtype[39m=[32m"submit"[39m
+              [36m>[39m
+                [0mLog in[0m
+              [36m</button>[39m
+            [36m</div>[39m
+          [36m</form>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"auth-links small"[39m
+          [36m>[39m
+            [36m<a[39m
+              [33mhref[39m=[32m"/forgot-password"[39m
+            [36m>[39m
+              [0mForgot your password?[0m
+            [36m</a>[39m
+            [36m<span>[39m
+              [0mNew here? [0m
+              [36m<a[39m
+                [33mhref[39m=[32m"/register"[39m
+              [36m>[39m
+                [0mCreate an account[0m
+              [36m</a>[39m
+            [36m</span>[39m
+          [36m</div>[39m
+        [36m</section>[39m
+      [36m</main>[39m
+      [36m<footer[39m
+        [33mclass[39m=[32m"footer"[39m
+      [36m>[39m
+        [36m<span>[39m
+          [0m┬⌐ [0m
+          [0m2026[0m
+          [0m [0m
+          [0mRedcap[0m
+        [36m</span>[39m
+        [36m<span>[39m
+          [0mLearn, practise, improve[0m
+        [36m</span>[39m
+      [36m</footer>[39m
+    [36m</div>[39m
+    [36m<div[39m
+      [33maria-live[39m=[32m"polite"[39m
+      [33mclass[39m=[32m"toast-region"[39m
+      [33mrole[39m=[32m"status"[39m
+    [36m/>[39m
+  [36m</div>[39m
+[36m</body>[39m
+[90m [2mΓ¥»[22m waitForWrapper 
+node_modules/@testing-library/dom/dist/wait-for.js:[2m163:27[22m[39m
+[90m [2mΓ¥»[22m 
+node_modules/@testing-library/dom/dist/query-helpers.js:[2m86:33[22m[39m
+[36m [2mΓ¥»[22m src/Practice.test.tsx:[2m37:40[22m[39m
+    [90m 35| [39m  [34mit[39m([32m"asks for an answer before 
+checking"[39m[33m,[39m [35masync[39m () [33m=>[39m {
+    [90m 36| [39m    
+[34mopenPractice[39m([32m"?question=qz1"[39m)[33m;[39m
+    [90m 37| [39m    [35mawait[39m 
+userEvent[33m.[39m[34mclick[39m([35mawait[39m 
+screen[33m.[39m[34mfindByRole[39m([32m"button"[39m[33m,[39m { 
+name[33m:[39m [32m"C[39mΓÇª
+    [90m   | [39m                                       [31m^[39m
+    [90m 38| [39m    [34mexpect[39m([35mawait[39m 
+screen[33m.[39m[34mfindByText[39m([32m"Choose an answer 
+first."[39m))[33m.[39m[34mtoBeInT[39mΓÇª
+    [90m 39| [39m  })[33m;[39m
+
+[31m[2mΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»
+[4/6]ΓÄ»[22m[39m
+
+[31m[1m[7m FAIL [27m[22m[39m src/Practice.test.tsx[2m > [22mPractice 
+quiz flow[2m > [22mdoes not crash on an unknown language in the address
+[31m[1mTestingLibraryElementError[22m[39m: Unable to find an element with 
+the text: /no questions match/i. This could be because the text is broken up by 
+multiple elements. In this case, you can provide a function for your text 
+matcher to make your matcher more flexible.
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"app"[39m
+    [36m>[39m
+      [36m<a[39m
+        [33mclass[39m=[32m"skip-link"[39m
+        [33mhref[39m=[32m"#main"[39m
+      [36m>[39m
+        [0mSkip to content[0m
+      [36m</a>[39m
+      [36m<header[39m
+        [33mclass[39m=[32m"header"[39m
+      [36m>[39m
+        [36m<a[39m
+          [33mclass[39m=[32m"brand"[39m
+          [33mhref[39m=[32m"/"[39m
+        [36m>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"logo"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-code-xml"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"24"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"24"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"m18 16 4-4-4-4"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"m6 8-4 4 4 4"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"m14.5 4-5 16"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+          [36m</span>[39m
+          [36m<span>[39m
+            [36m<span[39m
+              [33mclass[39m=[32m"brand-name"[39m
+            [36m>[39m
+              [0mRedcap[0m
+            [36m</span>[39m
+            [36m<span[39m
+              [33mclass[39m=[32m"brand-tagline"[39m
+            [36m>[39m
+              [0mLearn, practise, improve[0m
+            [36m</span>[39m
+          [36m</span>[39m
+        [36m</a>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"header-actions"[39m
+        [36m>[39m
+          [36m<button[39m
+            [33maria-label[39m=[32m"Switch to dark mode"[39m
+            [33mclass[39m=[32m"icon-btn"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-moon"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"20"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"20"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+          [36m</button>[39m
+          [36m<a[39m
+            [33mclass[39m=[32m"btn btn-secondary btn-sm"[39m
+            [33mhref[39m=[32m"/login"[39m
+          [36m>[39m
+            [0mLog in[0m
+          [36m</a>[39m
+          [36m<a[39m
+            [33mclass[39m=[32m"btn btn-primary btn-sm"[39m
+            [33mhref[39m=[32m"/register"[39m
+          [36m>[39m
+            [0mSign up[0m
+          [36m</a>[39m
+        [36m</div>[39m
+      [36m</header>[39m
+      [36m<main[39m
+        [33mclass[39m=[32m"public-main"[39m
+        [33mid[39m=[32m"main"[39m
+      [36m>[39m
+        [36m<section[39m
+          [33mclass[39m=[32m"card auth-card stack"[39m
+        [36m>[39m
+          [36m<h1[39m
+            [33mclass[39m=[32m"page-title"[39m
+          [36m>[39m
+            [0mLog in[0m
+          [36m</h1>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"muted"[39m
+          [36m>[39m
+            [0mWelcome back. Log in to continue learning.[0m
+          [36m</p>[39m
+          [36m<form[39m
+            [33mclass[39m=[32m"form"[39m
+            [33mnovalidate[39m=[32m""[39m
+          [36m>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"field"[39m
+            [36m>[39m
+              [36m<label[39m
+                [33mfor[39m=[32m"email"[39m
+              [36m>[39m
+                [0mEmail[0m
+              [36m</label>[39m
+              [36m<input[39m
+                [33mautocomplete[39m=[32m"email"[39m
+                [33mclass[39m=[32m"input"[39m
+                [33mid[39m=[32m"email"[39m
+                [33mtype[39m=[32m"email"[39m
+                [33mvalue[39m=[32m""[39m
+              [36m/>[39m
+            [36m</div>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"field"[39m
+            [36m>[39m
+              [36m<label[39m
+                [33mfor[39m=[32m"password"[39m
+              [36m>[39m
+                [0mPassword[0m
+              [36m</label>[39m
+              [36m<input[39m
+                [33mautocomplete[39m=[32m"current-password"[39m
+                [33mclass[39m=[32m"input"[39m
+                [33mid[39m=[32m"password"[39m
+                [33mtype[39m=[32m"password"[39m
+                [33mvalue[39m=[32m""[39m
+              [36m/>[39m
+            [36m</div>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"button-row"[39m
+            [36m>[39m
+              [36m<button[39m
+                [33mclass[39m=[32m"btn btn-primary btn-block"[39m
+                [33mtype[39m=[32m"submit"[39m
+              [36m>[39m
+                [0mLog in[0m
+              [36m</button>[39m
+            [36m</div>[39m
+          [36m</form>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"auth-links small"[39m
+          [36m>[39m
+            [36m<a[39m
+              [33mhref[39m=[32m"/forgot-password"[39m
+            [36m>[39m
+              [0mForgot your password?[0m
+            [36m</a>[39m
+            [36m<span>[39m
+              [0mNew here? [0m
+              [36m<a[39m
+                [33mhref[39m=[32m"/register"[39m
+              [36m>[39m
+                [0mCreate an account[0m
+              [36m</a>[39m
+            [36m</span>[39m
+          [36m</div>[39m
+        [36m</section>[39m
+      [36m</main>[39m
+      [36m<footer[39m
+        [33mclass[39m=[32m"footer"[39m
+      [36m>[39m
+        [36m<span>[39m
+          [0m┬⌐ [0m
+          [0m2026[0m
+          [0m [0m
+          [0mRedcap[0m
+        [36m</span>[39m
+        [36m<span>[39m
+          [0mLearn, practise, improve[0m
+        [36m</span>[39m
+      [36m</footer>[39m
+    [36m</div>[39m
+    [36m<div[39m
+      [33maria-live[39m=[32m"polite"[39m
+      [33mclass[39m=[32m"toast-region"[39m
+      [33mrole[39m=[32m"status"[39m
+    [36m/>[39m
+  [36m</div>[39m
+[36m</body>[39m
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"app"[39m
+    [36m>[39m
+      [36m<a[39m
+        [33mclass[39m=[32m"skip-link"[39m
+        [33mhref[39m=[32m"#main"[39m
+      [36m>[39m
+        [0mSkip to content[0m
+      [36m</a>[39m
+      [36m<header[39m
+        [33mclass[39m=[32m"header"[39m
+      [36m>[39m
+        [36m<a[39m
+          [33mclass[39m=[32m"brand"[39m
+          [33mhref[39m=[32m"/"[39m
+        [36m>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"logo"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-code-xml"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"24"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"24"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"m18 16 4-4-4-4"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"m6 8-4 4 4 4"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"m14.5 4-5 16"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+          [36m</span>[39m
+          [36m<span>[39m
+            [36m<span[39m
+              [33mclass[39m=[32m"brand-name"[39m
+            [36m>[39m
+              [0mRedcap[0m
+            [36m</span>[39m
+            [36m<span[39m
+              [33mclass[39m=[32m"brand-tagline"[39m
+            [36m>[39m
+              [0mLearn, practise, improve[0m
+            [36m</span>[39m
+          [36m</span>[39m
+        [36m</a>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"header-actions"[39m
+        [36m>[39m
+          [36m<button[39m
+            [33maria-label[39m=[32m"Switch to dark mode"[39m
+            [33mclass[39m=[32m"icon-btn"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-moon"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"20"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"20"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+          [36m</button>[39m
+          [36m<a[39m
+            [33mclass[39m=[32m"btn btn-secondary btn-sm"[39m
+            [33mhref[39m=[32m"/login"[39m
+          [36m>[39m
+            [0mLog in[0m
+          [36m</a>[39m
+          [36m<a[39m
+            [33mclass[39m=[32m"btn btn-primary btn-sm"[39m
+            [33mhref[39m=[32m"/register"[39m
+          [36m>[39m
+            [0mSign up[0m
+          [36m</a>[39m
+        [36m</div>[39m
+      [36m</header>[39m
+      [36m<main[39m
+        [33mclass[39m=[32m"public-main"[39m
+        [33mid[39m=[32m"main"[39m
+      [36m>[39m
+        [36m<section[39m
+          [33mclass[39m=[32m"card auth-card stack"[39m
+        [36m>[39m
+          [36m<h1[39m
+            [33mclass[39m=[32m"page-title"[39m
+          [36m>[39m
+            [0mLog in[0m
+          [36m</h1>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"muted"[39m
+          [36m>[39m
+            [0mWelcome back. Log in to continue learning.[0m
+          [36m</p>[39m
+          [36m<form[39m
+            [33mclass[39m=[32m"form"[39m
+            [33mnovalidate[39m=[32m""[39m
+          [36m>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"field"[39m
+            [36m>[39m
+              [36m<label[39m
+                [33mfor[39m=[32m"email"[39m
+              [36m>[39m
+                [0mEmail[0m
+              [36m</label>[39m
+              [36m<input[39m
+                [33mautocomplete[39m=[32m"email"[39m
+                [33mclass[39m=[32m"input"[39m
+                [33mid[39m=[32m"email"[39m
+                [33mtype[39m=[32m"email"[39m
+                [33mvalue[39m=[32m""[39m
+              [36m/>[39m
+            [36m</div>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"field"[39m
+            [36m>[39m
+              [36m<label[39m
+                [33mfor[39m=[32m"password"[39m
+              [36m>[39m
+                [0mPassword[0m
+              [36m</label>[39m
+              [36m<input[39m
+                [33mautocomplete[39m=[32m"current-password"[39m
+                [33mclass[39m=[32m"input"[39m
+                [33mid[39m=[32m"password"[39m
+                [33mtype[39m=[32m"password"[39m
+                [33mvalue[39m=[32m""[39m
+              [36m/>[39m
+            [36m</div>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"button-row"[39m
+            [36m>[39m
+              [36m<button[39m
+                [33mclass[39m=[32m"btn btn-primary btn-block"[39m
+                [33mtype[39m=[32m"submit"[39m
+              [36m>[39m
+                [0mLog in[0m
+              [36m</button>[39m
+            [36m</div>[39m
+          [36m</form>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"auth-links small"[39m
+          [36m>[39m
+            [36m<a[39m
+              [33mhref[39m=[32m"/forgot-password"[39m
+            [36m>[39m
+              [0mForgot your password?[0m
+            [36m</a>[39m
+            [36m<span>[39m
+              [0mNew here? [0m
+              [36m<a[39m
+                [33mhref[39m=[32m"/register"[39m
+              [36m>[39m
+                [0mCreate an account[0m
+              [36m</a>[39m
+            [36m</span>[39m
+          [36m</div>[39m
+        [36m</section>[39m
+      [36m</main>[39m
+      [36m<footer[39m
+        [33mclass[39m=[32m"footer"[39m
+      [36m>[39m
+        [36m<span>[39m
+          [0m┬⌐ [0m
+          [0m2026[0m
+          [0m [0m
+          [0mRedcap[0m
+        [36m</span>[39m
+        [36m<span>[39m
+          [0mLearn, practise, improve[0m
+        [36m</span>[39m
+      [36m</footer>[39m
+    [36m</div>[39m
+    [36m<div[39m
+      [33maria-live[39m=[32m"polite"[39m
+      [33mclass[39m=[32m"toast-region"[39m
+      [33mrole[39m=[32m"status"[39m
+    [36m/>[39m
+  [36m</div>[39m
+[36m</body>[39m
+[90m [2mΓ¥»[22m waitForWrapper 
+node_modules/@testing-library/dom/dist/wait-for.js:[2m163:27[22m[39m
+[90m [2mΓ¥»[22m 
+node_modules/@testing-library/dom/dist/query-helpers.js:[2m86:33[22m[39m
+[36m [2mΓ¥»[22m src/Practice.test.tsx:[2m43:25[22m[39m
+    [90m 41| [39m  [34mit[39m([32m"does not crash on an unknown language in 
+the address"[39m[33m,[39m [35masync[39m () ΓÇª
+    [90m 42| [39m    
+[34mopenPractice[39m([32m"?language=does-not-exist&topic=x"[39m)[33m;[39m
+    [90m 43| [39m    [34mexpect[39m([35mawait[39m 
+screen[33m.[39m[34mfindByText[39m([36m/no questions match/i[39m[33m,[39m 
+{}[33m,[39m wait))[33m.[39m[34mt[39mΓÇª
+    [90m   | [39m                        [31m^[39m
+    [90m 44| [39m  })[33m;[39m
+    [90m 45| [39m
+
+[31m[2mΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»
+[5/6]ΓÄ»[22m[39m
+
+[31m[1m[7m FAIL [27m[22m[39m src/Practice.test.tsx[2m > [22mPractice 
+quiz flow[2m > [22mshows and hides the hint
+[31m[1mTestingLibraryElementError[22m[39m: Unable to find role="button" and 
+name "Show hint"
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"app"[39m
+    [36m>[39m
+      [36m<a[39m
+        [33mclass[39m=[32m"skip-link"[39m
+        [33mhref[39m=[32m"#main"[39m
+      [36m>[39m
+        [0mSkip to content[0m
+      [36m</a>[39m
+      [36m<header[39m
+        [33mclass[39m=[32m"header"[39m
+      [36m>[39m
+        [36m<a[39m
+          [33mclass[39m=[32m"brand"[39m
+          [33mhref[39m=[32m"/"[39m
+        [36m>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"logo"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-code-xml"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"24"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"24"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"m18 16 4-4-4-4"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"m6 8-4 4 4 4"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"m14.5 4-5 16"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+          [36m</span>[39m
+          [36m<span>[39m
+            [36m<span[39m
+              [33mclass[39m=[32m"brand-name"[39m
+            [36m>[39m
+              [0mRedcap[0m
+            [36m</span>[39m
+            [36m<span[39m
+              [33mclass[39m=[32m"brand-tagline"[39m
+            [36m>[39m
+              [0mLearn, practise, improve[0m
+            [36m</span>[39m
+          [36m</span>[39m
+        [36m</a>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"header-actions"[39m
+        [36m>[39m
+          [36m<button[39m
+            [33maria-label[39m=[32m"Switch to dark mode"[39m
+            [33mclass[39m=[32m"icon-btn"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-moon"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"20"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"20"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+          [36m</button>[39m
+          [36m<a[39m
+            [33mclass[39m=[32m"btn btn-secondary btn-sm"[39m
+            [33mhref[39m=[32m"/login"[39m
+          [36m>[39m
+            [0mLog in[0m
+          [36m</a>[39m
+          [36m<a[39m
+            [33mclass[39m=[32m"btn btn-primary btn-sm"[39m
+            [33mhref[39m=[32m"/register"[39m
+          [36m>[39m
+            [0mSign up[0m
+          [36m</a>[39m
+        [36m</div>[39m
+      [36m</header>[39m
+      [36m<main[39m
+        [33mclass[39m=[32m"public-main"[39m
+        [33mid[39m=[32m"main"[39m
+      [36m>[39m
+        [36m<section[39m
+          [33mclass[39m=[32m"card auth-card stack"[39m
+        [36m>[39m
+          [36m<h1[39m
+            [33mclass[39m=[32m"page-title"[39m
+          [36m>[39m
+            [0mLog in[0m
+          [36m</h1>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"muted"[39m
+          [36m>[39m
+            [0mWelcome back. Log in to continue learning.[0m
+          [36m</p>[39m
+          [36m<form[39m
+            [33mclass[39m=[32m"form"[39m
+            [33mnovalidate[39m=[32m""[39m
+          [36m>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"field"[39m
+            [36m>[39m
+              [36m<label[39m
+                [33mfor[39m=[32m"email"[39m
+              [36m>[39m
+                [0mEmail[0m
+              [36m</label>[39m
+              [36m<input[39m
+                [33mautocomplete[39m=[32m"email"[39m
+                [33mclass[39m=[32m"input"[39m
+                [33mid[39m=[32m"email"[39m
+                [33mtype[39m=[32m"email"[39m
+                [33mvalue[39m=[32m""[39m
+              [36m/>[39m
+            [36m</div>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"field"[39m
+            [36m>[39m
+              [36m<label[39m
+                [33mfor[39m=[32m"password"[39m
+              [36m>[39m
+                [0mPassword[0m
+              [36m</label>[39m
+              [36m<input[39m
+                [33mautocomplete[39m=[32m"current-password"[39m
+                [33mclass[39m=[32m"input"[39m
+                [33mid[39m=[32m"password"[39m
+                [33mtype[39m=[32m"password"[39m
+                [33mvalue[39m=[32m""[39m
+              [36m/>[39m
+            [36m</div>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"button-row"[39m
+            [36m>[39m
+              [36m<button[39m
+                [33mclass[39m=[32m"btn btn-primary btn-block"[39m
+                [33mtype[39m=[32m"submit"[39m
+              [36m>[39m
+                [0mLog in[0m
+              [36m</button>[39m
+            [36m</div>[39m
+          [36m</form>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"auth-links small"[39m
+          [36m>[39m
+            [36m<a[39m
+              [33mhref[39m=[32m"/forgot-password"[39m
+            [36m>[39m
+              [0mForgot your password?[0m
+            [36m</a>[39m
+            [36m<span>[39m
+              [0mNew here? [0m
+              [36m<a[39m
+                [33mhref[39m=[32m"/register"[39m
+              [36m>[39m
+                [0mCreate an account[0m
+              [36m</a>[39m
+            [36m</span>[39m
+          [36m</div>[39m
+        [36m</section>[39m
+      [36m</main>[39m
+      [36m<footer[39m
+        [33mclass[39m=[32m"footer"[39m
+      [36m>[39m
+        [36m<span>[39m
+          [0m┬⌐ [0m
+          [0m2026[0m
+          [0m [0m
+          [0mRedcap[0m
+        [36m</span>[39m
+        [36m<span>[39m
+          [0mLearn, practise, improve[0m
+        [36m</span>[39m
+      [36m</footer>[39m
+    [36m</div>[39m
+    [36m<div[39m
+      [33maria-live[39m=[32m"polite"[39m
+      [33mclass[39m=[32m"toast-region"[39m
+      [33mrole[39m=[32m"status"[39m
+    [36m/>[39m
+  [36m</div>[39m
+[36m</body>[39m
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"app"[39m
+    [36m>[39m
+      [36m<a[39m
+        [33mclass[39m=[32m"skip-link"[39m
+        [33mhref[39m=[32m"#main"[39m
+      [36m>[39m
+        [0mSkip to content[0m
+      [36m</a>[39m
+      [36m<header[39m
+        [33mclass[39m=[32m"header"[39m
+      [36m>[39m
+        [36m<a[39m
+          [33mclass[39m=[32m"brand"[39m
+          [33mhref[39m=[32m"/"[39m
+        [36m>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"logo"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-code-xml"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"24"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"24"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"m18 16 4-4-4-4"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"m6 8-4 4 4 4"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"m14.5 4-5 16"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+          [36m</span>[39m
+          [36m<span>[39m
+            [36m<span[39m
+              [33mclass[39m=[32m"brand-name"[39m
+            [36m>[39m
+              [0mRedcap[0m
+            [36m</span>[39m
+            [36m<span[39m
+              [33mclass[39m=[32m"brand-tagline"[39m
+            [36m>[39m
+              [0mLearn, practise, improve[0m
+            [36m</span>[39m
+          [36m</span>[39m
+        [36m</a>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"header-actions"[39m
+        [36m>[39m
+          [36m<button[39m
+            [33maria-label[39m=[32m"Switch to dark mode"[39m
+            [33mclass[39m=[32m"icon-btn"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33mclass[39m=[32m"lucide lucide-moon"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"20"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"20"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+          [36m</button>[39m
+          [36m<a[39m
+            [33mclass[39m=[32m"btn btn-secondary btn-sm"[39m
+            [33mhref[39m=[32m"/login"[39m
+          [36m>[39m
+            [0mLog in[0m
+          [36m</a>[39m
+          [36m<a[39m
+            [33mclass[39m=[32m"btn btn-primary btn-sm"[39m
+            [33mhref[39m=[32m"/register"[39m
+          [36m>[39m
+            [0mSign up[0m
+          [36m</a>[39m
+        [36m</div>[39m
+      [36m</header>[39m
+      [36m<main[39m
+        [33mclass[39m=[32m"public-main"[39m
+        [33mid[39m=[32m"main"[39m
+      [36m>[39m
+        [36m<section[39m
+          [33mclass[39m=[32m"card auth-card stack"[39m
+        [36m>[39m
+          [36m<h1[39m
+            [33mclass[39m=[32m"page-title"[39m
+          [36m>[39m
+            [0mLog in[0m
+          [36m</h1>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"muted"[39m
+          [36m>[39m
+            [0mWelcome back. Log in to continue learning.[0m
+          [36m</p>[39m
+          [36m<form[39m
+            [33mclass[39m=[32m"form"[39m
+            [33mnovalidate[39m=[32m""[39m
+          [36m>[39m
+            [36m<div[39m
+[2m Test Files [22m [1m[31m2 failed[39m[22m[2m | [22m[1m[32m1 passed[39m[22m[90m (3)[39m
+[2m      Tests [22m [1m[31m6 failed[39m[22m[2m | [22m[1m[32m21 passed[39m[22m[90m (27)[39m
+[2m   Start at [22m 18:01:23
+[2m   Duration [22m 22.71s[2m (transform 382ms, setup 889ms, collect 1.43s, tests 26.08s, environment 2.87s, prepare 799ms)[22m
+
+              [33mclass[39m=[32m"field"[39m
+            [36m>[39m
+              [36m<label[39m
+                [33mfor[39m=[32m"email"[39m
+              [36m>[39m
+                [0mEmail[0m
+              [36m</label>[39m
+              [36m<input[39m
+                [33mautocomplete[39m=[32m"email"[39m
+                [33mclass[39m=[32m"input"[39m
+                [33mid[39m=[32m"email"[39m
+                [33mtype[39m=[32m"email"[39m
+                [33mvalue[39m=[32m""[39m
+              [36m/>[39m
+            [36m</div>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"field"[39m
+            [36m>[39m
+              [36m<label[39m
+                [33mfor[39m=[32m"password"[39m
+              [36m>[39m
+                [0mPassword[0m
+              [36m</label>[39m
+              [36m<input[39m
+                [33mautocomplete[39m=[32m"current-password"[39m
+                [33mclass[39m=[32m"input"[39m
+                [33mid[39m=[32m"password"[39m
+                [33mtype[39m=[32m"password"[39m
+                [33mvalue[39m=[32m""[39m
+              [36m/>[39m
+            [36m</div>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"button-row"[39m
+            [36m>[39m
+              [36m<button[39m
+                [33mclass[39m=[32m"btn btn-primary btn-block"[39m
+                [33mtype[39m=[32m"submit"[39m
+              [36m>[39m
+                [0mLog in[0m
+              [36m</button>[39m
+            [36m</div>[39m
+          [36m</form>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"auth-links small"[39m
+          [36m>[39m
+            [36m<a[39m
+              [33mhref[39m=[32m"/forgot-password"[39m
+            [36m>[39m
+              [0mForgot your password?[0m
+            [36m</a>[39m
+            [36m<span>[39m
+              [0mNew here? [0m
+              [36m<a[39m
+                [33mhref[39m=[32m"/register"[39m
+              [36m>[39m
+                [0mCreate an account[0m
+              [36m</a>[39m
+            [36m</span>[39m
+          [36m</div>[39m
+        [36m</section>[39m
+      [36m</main>[39m
+      [36m<footer[39m
+        [33mclass[39m=[32m"footer"[39m
+      [36m>[39m
+        [36m<span>[39m
+          [0m┬⌐ [0m
+          [0m2026[0m
+          [0m [0m
+          [0mRedcap[0m
+        [36m</span>[39m
+        [36m<span>[39m
+          [0mLearn, practise, improve[0m
+        [36m</span>[39m
+      [36m</footer>[39m
+    [36m</div>[39m
+    [36m<div[39m
+      [33maria-live[39m=[32m"polite"[39m
+      [33mclass[39m=[32m"toast-region"[39m
+      [33mrole[39m=[32m"status"[39m
+    [36m/>[39m
+  [36m</div>[39m
+[36m</body>[39m
+[90m [2mΓ¥»[22m waitForWrapper 
+node_modules/@testing-library/dom/dist/wait-for.js:[2m163:27[22m[39m
+[90m [2mΓ¥»[22m 
+node_modules/@testing-library/dom/dist/query-helpers.js:[2m86:33[22m[39m
+[36m [2mΓ¥»[22m src/Practice.test.tsx:[2m48:40[22m[39m
+    [90m 46| [39m  [34mit[39m([32m"shows and hides the 
+hint"[39m[33m,[39m [35masync[39m () [33m=>[39m {
+    [90m 47| [39m    
+[34mopenPractice[39m([32m"?question=qz1"[39m)[33m;[39m
+    [90m 48| [39m    [35mawait[39m 
+userEvent[33m.[39m[34mclick[39m([35mawait[39m 
+screen[33m.[39m[34mfindByRole[39m([32m"button"[39m[33m,[39m { 
+name[33m:[39m [32m"S[39mΓÇª
+    [90m   | [39m                                       [31m^[39m
+    [90m 49| [39m    
+[34mexpect[39m(screen[33m.[39m[34mgetByText[39m([36m/three-letter 
+keyword/i[39m))[33m.[39m[34mtoBeInTheDocumen[39mΓÇª
+    [90m 50| [39m    [35mawait[39m userEvent[33m.[39m[34mclick[39m(screen
+[33m.[39m[34mgetByRole[39m([32m"button"[39m[33m,[39m { name[33m:[39m 
+[32m"Hide hin[39mΓÇª
+
+[31m[2mΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»
+[6/6]ΓÄ»[22m[39m
+
