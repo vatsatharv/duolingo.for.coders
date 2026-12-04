@@ -1,4 +1,4 @@
-# Redcap
+# Duolingo for Coders
 
 A simple, professional programming-learning platform. React + TypeScript + Vite.
 No characters or game elements: just lessons, practice and clear progress.
