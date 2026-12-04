@@ -50,23 +50,3 @@ Signed in: Dashboard, Learning path, Lesson, Practice, Performance, Things to wo
 
 XP, streaks, quests and leaderboards are written but switched off. Turn them on with
 `features.gamification` in `src/config.ts` if the team decides to include them.
-
-## Connecting the backend
-
-1. Copy `.env.example` to `.env` and set `VITE_API_URL=http://localhost:4000/api`.
-2. Every function in `src/api.ts` then calls the real endpoint instead of the mock.
-3. Wired endpoints: `/auth/register`, `/auth/login`, `/auth/logout`, `/auth/forgot-password`,
-   `/lessons/:id/complete`, `/submissions`, `/leaderboards/:scope`.
-4. Still local until the backend provides them: the language/topic catalog, lesson text, questions,
-   progress, profile and submission history (all read through `src/data.ts` and `useStored`).
-   Replace those one at a time, using the endpoints in the project document.
-5. A `401` answer logs the student out and shows "Your session expired".
-
-The mock answer checks in `utils.ts` (`checkSolution`, `checkQuiz`) exist only so the screens can be designed.
-The backend must decide whether code or a quiz answer is correct. Never award completion in the browser.
-
-## Known limits
-
-- Only 6 of 273 lessons have written text (Python: Introduction and Variables). Other lessons show a placeholder and the language example until content is added in `src/content.ts` or loaded from the backend.
-- Mock accounts share one browser's saved progress (it is not stored per user).
-- Tests were written but could not be run where this version was prepared. Run `npm install && npm test && npm run build` first.
